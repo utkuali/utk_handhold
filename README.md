@@ -10,13 +10,13 @@ post any part of it here: not the protected files, and not the files you are all
 ## Installation and guide
 
 [GUIDE.md](GUIDE.md) is the resource's own README: requirements, installation, every setting, the interaction
-systems and frameworks it works with (with examples for your own), the exports and events for other resources, debug
-mode and pose tuning, and troubleshooting. It describes the version named at its top.
+systems and frameworks it works with (with examples for your own), the exports and events for other resources, custom
+poses, and troubleshooting. It describes the version named at its top.
 
 ## Before you open an issue
 
 1. Check that you run the latest version. The version is in `fxmanifest.lua` and at the top of the resource's
-   `README.md`.
+   `README.md`, and the server console says when a newer one is out ([version.json](version.json)).
 2. Read the [guide](GUIDE.md), above all its **Troubleshooting** section.
 3. Search the [open and closed issues](../../issues?q=is%3Aissue) in case it has been reported already.
 

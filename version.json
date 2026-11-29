@@ -1,0 +1,21 @@
+{
+  "latest": "1.1.0",
+  "url": "https://portal.cfx.re/assets/granted-assets",
+  "releases": [
+    {
+      "version": "1.1.0",
+      "changes": [
+        "15 more languages: German, French, Spanish, Portuguese (Brazil), Italian, Dutch, Polish, Russian, Czech, Swedish, Danish, Romanian, Hungarian, Chinese (Simplified) and Arabic (right to left)",
+        "Config.SyncDistance: how far players see other players' holds (default 50 m, 15 to 200 m)",
+        "Config.VersionCheck: this notice"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "changes": [
+        "Front hold: the two come face to face without turning aside first",
+        "Hand in hand: walking round to the other side changes hands sooner and more cleanly"
+      ]
+    }
+  ]
+}

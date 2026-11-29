@@ -6,7 +6,7 @@ face to face.
 Nothing is attached and nobody is frozen. Both players keep walking on their own, the hands follow them, every player
 around sees the hold, and a hold that is pulled too far lets go and comes back by itself.
 
-Version 1.0.1. Standalone: no framework is required.
+Version 1.1.0. Standalone: no framework is required.
 
 ## Contents
 
@@ -110,6 +110,7 @@ Good to know:
 | `Config.Keys` | G, H, J, O | Default keys. A default only reaches players who never had the binding. `''` leaves a key unbound. |
 | `Config.DefaultWalk` | `true` | The game's default walk style while holding, so that two players keep one pace; their own style comes back after. |
 | `Config.SyncDistance` | `50` | Metres within which players see other players' holds. Decided by the server and sent to every player; kept within 15 to 200. |
+| `Config.VersionCheck` | `true` | Ten seconds after the start the server checks once for a newer version and says so in the server console, with what changed. `false`: no check. |
 | `Config.Holds` | all `true` | Switch `hand`, `front` or `firm` off for everyone. |
 | `Config.OfferTime` | `45` | Seconds a hand stays held out. |
 | `Config.RecoverTime` | `8` | Seconds a broken hold can come back. |
