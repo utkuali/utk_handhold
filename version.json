@@ -4,18 +4,166 @@
   "releases": [
     {
       "version": "1.1.0",
-      "changes": [
-        "15 more languages: German, French, Spanish, Portuguese (Brazil), Italian, Dutch, Polish, Russian, Czech, Swedish, Danish, Romanian, Hungarian, Chinese (Simplified) and Arabic (right to left)",
-        "Config.SyncDistance: how far players see other players' holds (default 50 m, 15 to 200 m)",
-        "Config.VersionCheck: this notice"
-      ]
+      "changes": {
+        "en": [
+          "15 more languages: German, French, Spanish, Portuguese (Brazil), Italian, Dutch, Polish, Russian, Czech, Swedish, Danish, Romanian, Hungarian, Chinese (Simplified) and Arabic (right to left)",
+          "Config.SyncDistance: how far players see other players' holds (default 50 m, 15 to 200 m)",
+          "Config.VersionCheck: this notice, in the server's language"
+        ],
+        "tr": [
+          "15 yeni dil, Arapça dahil (sağdan sola)",
+          "Config.SyncDistance: oyuncuların diğer oyuncuların tutuşlarını ne kadar uzaktan gördüğü (varsayılan 50 m, 15–200 m)",
+          "Config.VersionCheck: bu bildirim, sunucunun dilinde"
+        ],
+        "de": [
+          "15 neue Sprachen, darunter Arabisch (von rechts nach links)",
+          "Config.SyncDistance: wie weit Spieler die Griffe anderer Spieler sehen (Standard 50 m, 15–200 m)",
+          "Config.VersionCheck: dieser Hinweis, in der Sprache des Servers"
+        ],
+        "fr": [
+          "15 nouvelles langues, dont l'arabe (de droite à gauche)",
+          "Config.SyncDistance : distance à laquelle les joueurs voient les mains tenues des autres (50 m par défaut, de 15 à 200 m)",
+          "Config.VersionCheck : cet avis, dans la langue du serveur"
+        ],
+        "es": [
+          "15 idiomas nuevos, incluido el árabe (de derecha a izquierda)",
+          "Config.SyncDistance: a qué distancia ven los jugadores las manos tomadas de otros (50 m por defecto, de 15 a 200 m)",
+          "Config.VersionCheck: este aviso, en el idioma del servidor"
+        ],
+        "pt-br": [
+          "15 novos idiomas, incluindo árabe (da direita para a esquerda)",
+          "Config.SyncDistance: a que distância os jogadores veem as mãos dadas dos outros (padrão 50 m, de 15 a 200 m)",
+          "Config.VersionCheck: este aviso, no idioma do servidor"
+        ],
+        "it": [
+          "15 nuove lingue, tra cui l'arabo (da destra a sinistra)",
+          "Config.SyncDistance: a che distanza i giocatori vedono le prese degli altri (predefinito 50 m, da 15 a 200 m)",
+          "Config.VersionCheck: questo avviso, nella lingua del server"
+        ],
+        "nl": [
+          "15 nieuwe talen, waaronder Arabisch (van rechts naar links)",
+          "Config.SyncDistance: hoe ver spelers de handgrepen van anderen zien (standaard 50 m, 15 tot 200 m)",
+          "Config.VersionCheck: deze melding, in de taal van de server"
+        ],
+        "pl": [
+          "15 nowych języków, w tym arabski (od prawej do lewej)",
+          "Config.SyncDistance: z jakiej odległości gracze widzą trzymanie się za ręce innych (domyślnie 50 m, od 15 do 200 m)",
+          "Config.VersionCheck: to powiadomienie, w języku serwera"
+        ],
+        "ru": [
+          "15 новых языков, включая арабский (справа налево)",
+          "Config.SyncDistance: на каком расстоянии игроки видят, как другие держатся за руки (по умолчанию 50 м, от 15 до 200 м)",
+          "Config.VersionCheck: это уведомление, на языке сервера"
+        ],
+        "cs": [
+          "15 nových jazyků včetně arabštiny (zprava doleva)",
+          "Config.SyncDistance: na jakou vzdálenost hráči vidí držení rukou ostatních (výchozí 50 m, 15 až 200 m)",
+          "Config.VersionCheck: toto upozornění, v jazyce serveru"
+        ],
+        "sv": [
+          "15 nya språk, bland annat arabiska (från höger till vänster)",
+          "Config.SyncDistance: hur långt bort spelare ser andras handgrepp (standard 50 m, 15 till 200 m)",
+          "Config.VersionCheck: det här meddelandet, på serverns språk"
+        ],
+        "da": [
+          "15 nye sprog, blandt andet arabisk (fra højre mod venstre)",
+          "Config.SyncDistance: hvor langt væk spillere ser andres håndgreb (standard 50 m, 15 til 200 m)",
+          "Config.VersionCheck: denne besked, på serverens sprog"
+        ],
+        "ro": [
+          "15 limbi noi, inclusiv araba (de la dreapta la stânga)",
+          "Config.SyncDistance: de la ce distanță văd jucătorii mâinile ținute ale altora (implicit 50 m, între 15 și 200 m)",
+          "Config.VersionCheck: acest anunț, în limba serverului"
+        ],
+        "hu": [
+          "15 új nyelv, köztük az arab (jobbról balra)",
+          "Config.SyncDistance: milyen messziről látják a játékosok mások kézfogását (alapértelmezés 50 m, 15–200 m)",
+          "Config.VersionCheck: ez az értesítés, a szerver nyelvén"
+        ],
+        "zh-cn": [
+          "新增 15 种语言，包括阿拉伯语（从右到左）",
+          "Config.SyncDistance：玩家能看到其他玩家牵手的距离（默认 50 米，15 到 200 米）",
+          "Config.VersionCheck：本提示，使用服务器的语言"
+        ],
+        "ar": [
+          "15 لغة جديدة، منها العربية (من اليمين إلى اليسار)",
+          "Config.SyncDistance: المسافة التي يرى منها اللاعبون إمساك الآخرين بالأيدي (الافتراضي 50 م، من 15 إلى 200 م)",
+          "Config.VersionCheck: هذا التنبيه، بلغة الخادم"
+        ]
+      }
     },
     {
       "version": "1.0.1",
-      "changes": [
-        "Front hold: the two come face to face without turning aside first",
-        "Hand in hand: walking round to the other side changes hands sooner and more cleanly"
-      ]
+      "changes": {
+        "en": [
+          "Front hold: the two come face to face without turning aside first",
+          "Hand in hand: walking round to the other side changes hands sooner and more cleanly"
+        ],
+        "tr": [
+          "Önden tutuş: iki oyuncu önce yana dönmeden yüz yüze gelir",
+          "El ele: diğer tarafa geçince el değişimi daha erken ve daha temiz olur"
+        ],
+        "de": [
+          "Griff von vorne: die beiden stehen sich gegenüber, ohne sich vorher zur Seite zu drehen",
+          "Hand in Hand: wer auf die andere Seite geht, wechselt die Hand früher und sauberer"
+        ],
+        "fr": [
+          "Prise de face : les deux se font face sans se détourner d'abord",
+          "Main dans la main : passer de l'autre côté change de main plus tôt et plus proprement"
+        ],
+        "es": [
+          "Agarre de frente: los dos quedan cara a cara sin girarse antes hacia un lado",
+          "De la mano: al pasar al otro lado, el cambio de mano es más rápido y limpio"
+        ],
+        "pt-br": [
+          "Mãos de frente: os dois ficam cara a cara sem virar para o lado antes",
+          "De mãos dadas: ao passar para o outro lado, a troca de mão é mais rápida e limpa"
+        ],
+        "it": [
+          "Presa frontale: i due si mettono faccia a faccia senza girarsi prima di lato",
+          "Mano nella mano: passando dall'altro lato il cambio di mano è più rapido e pulito"
+        ],
+        "nl": [
+          "Beide handen: de twee komen tegenover elkaar zonder eerst opzij te draaien",
+          "Hand in hand: wie naar de andere kant loopt, wisselt sneller en netter van hand"
+        ],
+        "pl": [
+          "Trzymanie z przodu: oboje stają twarzą w twarz bez wcześniejszego obracania się w bok",
+          "Za rękę: przejście na drugą stronę zmienia rękę szybciej i płynniej"
+        ],
+        "ru": [
+          "Хват спереди: двое встают лицом к лицу, не отворачиваясь сначала в сторону",
+          "За руку: при переходе на другую сторону рука меняется раньше и плавнее"
+        ],
+        "cs": [
+          "Držení zepředu: oba se postaví tváří v tvář, aniž by se nejdřív otočili stranou",
+          "Za ruku: při přechodu na druhou stranu se ruka vymění dřív a čistěji"
+        ],
+        "sv": [
+          "Grepp framifrån: de två hamnar ansikte mot ansikte utan att först vända sig åt sidan",
+          "Hand i hand: den som går över till andra sidan byter hand tidigare och smidigare"
+        ],
+        "da": [
+          "Greb forfra: de to kommer ansigt til ansigt uden først at dreje til siden",
+          "Hånd i hånd: den, der går over på den anden side, skifter hånd tidligere og pænere"
+        ],
+        "ro": [
+          "Ținere din față: cei doi ajung față în față fără să se întoarcă mai întâi lateral",
+          "De mână: trecerea pe cealaltă parte schimbă mâna mai devreme și mai curat"
+        ],
+        "hu": [
+          "Szemből fogás: a két játékos úgy kerül szembe egymással, hogy előbb nem fordul oldalra",
+          "Kézen fogás: ha valaki átmegy a másik oldalra, korábban és simábban vált kezet"
+        ],
+        "zh-cn": [
+          "正面牵手：两人直接面对面，不再先转向一侧",
+          "牵手：走到另一侧时换手更早、更顺畅"
+        ],
+        "ar": [
+          "الإمساك من الأمام: يقف الاثنان وجهاً لوجه دون الالتفات جانباً أولاً",
+          "اليد في اليد: عند الانتقال إلى الجهة الأخرى يتم تبديل اليد أسرع وبشكل أنظف"
+        ]
+      }
     }
   ]
 }

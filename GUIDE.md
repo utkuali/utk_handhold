@@ -110,7 +110,7 @@ Good to know:
 | `Config.Keys` | G, H, J, O | Default keys. A default only reaches players who never had the binding. `''` leaves a key unbound. |
 | `Config.DefaultWalk` | `true` | The game's default walk style while holding, so that two players keep one pace; their own style comes back after. |
 | `Config.SyncDistance` | `50` | Metres within which players see other players' holds. Decided by the server and sent to every player; kept within 15 to 200. |
-| `Config.VersionCheck` | `true` | Ten seconds after the start the server checks once for a newer version and says so in the server console, with what changed. `false`: no check. |
+| `Config.VersionCheck` | `true` | Ten seconds after the start the server checks once for a newer version and says so in the server console, with what changed, in the language of `Config.Locale`. `false`: no check. |
 | `Config.Holds` | all `true` | Switch `hand`, `front` or `firm` off for everyone. |
 | `Config.OfferTime` | `45` | Seconds a hand stays held out. |
 | `Config.RecoverTime` | `8` | Seconds a broken hold can come back. |
