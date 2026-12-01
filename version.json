@@ -1,7 +1,131 @@
 {
-  "latest": "1.1.0",
+  "latest": "1.1.1",
   "url": "https://portal.cfx.re/assets/granted-assets",
   "releases": [
+    {
+      "version": "1.1.1",
+      "changes": {
+        "en": [
+          "^1IMPORTANT:^7 ^3fixes a server hitch on Qbox (qbx_core) and QBCore (qb-core) servers.^7 The framework check copied the whole core object and the player twice a second for every player holding hands, which raised the server time of utk_handhold and qbx_core/qb-core.",
+          "^2Qbox:^7 dead, last stand and handcuffed are read once and then followed through Qbox's own event: no calls to qbx_core while holds run.",
+          "^2QBCore:^7 single values through the player's own GetMetaData, never the whole player or core object.",
+          "^2Client:^7 the checks that ran every frame while walking hand in hand reuse their answer for 250 ms.",
+          "^3Edited bridge/server.lua? Take the new one and put your own lines back into Bridge.isBlocked.^7"
+        ],
+        "tr": [
+          "^1ÖNEMLİ:^7 ^3Qbox (qbx_core) ve QBCore (qb-core) sunucularındaki takılmayı düzeltir.^7 Framework kontrolü el ele tutuşan her oyuncu için saniyede iki kez tüm core nesnesini ve oyuncuyu kopyalıyor, utk_handhold ile qbx_core/qb-core'un sunucu süresini yükseltiyordu.",
+          "^2Qbox:^7 ölü, son nefes ve kelepçeli değerleri bir kez okunur, sonra Qbox'un kendi olayıyla takip edilir: tutuşmalar sürerken qbx_core'a hiç çağrı yapılmaz.",
+          "^2QBCore:^7 oyuncunun kendi GetMetaData'sı üzerinden tek tek değerler; asla tüm oyuncu veya core nesnesi değil.",
+          "^2İstemci:^7 el ele yürürken her karede çalışan kontroller cevaplarını 250 ms boyunca yeniden kullanır.",
+          "^3bridge/server.lua dosyasını değiştirdiyseniz yenisini alın ve kendi satırlarınızı Bridge.isBlocked içine geri ekleyin.^7"
+        ],
+        "de": [
+          "^1WICHTIG:^7 ^3behebt einen Server-Hänger auf Qbox- (qbx_core) und QBCore-Servern (qb-core).^7 Die Framework-Prüfung kopierte für jeden Spieler, der Hände hält, zweimal pro Sekunde das gesamte Core-Objekt und den Spieler, was die Serverzeit von utk_handhold und qbx_core/qb-core erhöhte.",
+          "^2Qbox:^7 tot, letzter Atemzug und gefesselt werden einmal gelesen und dann über Qbox' eigenes Event verfolgt: keine Aufrufe an qbx_core, solange Halte laufen.",
+          "^2QBCore:^7 einzelne Werte über das eigene GetMetaData des Spielers, nie der ganze Spieler oder das Core-Objekt.",
+          "^2Client:^7 die Prüfungen, die beim Händchenhalten jeden Frame liefen, verwenden ihre Antwort 250 ms lang wieder.",
+          "^3bridge/server.lua geändert? Nimm die neue Datei und füge deine eigenen Zeilen wieder in Bridge.isBlocked ein.^7"
+        ],
+        "fr": [
+          "^1IMPORTANT :^7 ^3corrige un ralentissement serveur sur Qbox (qbx_core) et QBCore (qb-core).^7 La vérification du framework copiait l'objet core entier et le joueur deux fois par seconde pour chaque joueur tenant une main, ce qui augmentait le temps serveur d'utk_handhold et de qbx_core/qb-core.",
+          "^2Qbox :^7 mort, dernier souffle et menotté sont lus une fois puis suivis via l'événement de Qbox : aucun appel à qbx_core pendant les prises.",
+          "^2QBCore :^7 des valeurs uniques via le GetMetaData du joueur, jamais le joueur entier ni l'objet core.",
+          "^2Client :^7 les vérifications qui tournaient à chaque image en marchant main dans la main réutilisent leur réponse pendant 250 ms.",
+          "^3Vous avez modifié bridge/server.lua ? Prenez le nouveau fichier et remettez vos lignes dans Bridge.isBlocked.^7"
+        ],
+        "es": [
+          "^1IMPORTANTE:^7 ^3corrige un tirón del servidor en Qbox (qbx_core) y QBCore (qb-core).^7 La comprobación del framework copiaba el objeto core completo y el jugador dos veces por segundo por cada jugador que se daba la mano, lo que subía el tiempo de servidor de utk_handhold y qbx_core/qb-core.",
+          "^2Qbox:^7 muerto, última vida y esposado se leen una vez y luego se siguen con el evento propio de Qbox: ninguna llamada a qbx_core mientras duran los agarres.",
+          "^2QBCore:^7 valores sueltos mediante el GetMetaData del propio jugador, nunca el jugador entero ni el objeto core.",
+          "^2Cliente:^7 las comprobaciones que corrían cada fotograma al caminar de la mano reutilizan su respuesta durante 250 ms.",
+          "^3¿Modificaste bridge/server.lua? Usa el nuevo y vuelve a poner tus líneas en Bridge.isBlocked.^7"
+        ],
+        "pt-br": [
+          "^1IMPORTANTE:^7 ^3corrige um travamento do servidor no Qbox (qbx_core) e no QBCore (qb-core).^7 A verificação do framework copiava o objeto core inteiro e o jogador duas vezes por segundo para cada jogador de mãos dadas, o que aumentava o tempo de servidor do utk_handhold e do qbx_core/qb-core.",
+          "^2Qbox:^7 morto, último suspiro e algemado são lidos uma vez e depois acompanhados pelo próprio evento do Qbox: nenhuma chamada ao qbx_core enquanto as mãos estão dadas.",
+          "^2QBCore:^7 valores únicos pelo GetMetaData do próprio jogador, nunca o jogador inteiro nem o objeto core.",
+          "^2Cliente:^7 as verificações que rodavam a cada quadro ao andar de mãos dadas reutilizam a resposta por 250 ms.",
+          "^3Alterou o bridge/server.lua? Use o novo e coloque suas linhas de volta em Bridge.isBlocked.^7"
+        ],
+        "it": [
+          "^1IMPORTANTE:^7 ^3corregge un rallentamento del server su Qbox (qbx_core) e QBCore (qb-core).^7 Il controllo del framework copiava l'intero oggetto core e il giocatore due volte al secondo per ogni giocatore che si teneva per mano, alzando il tempo server di utk_handhold e qbx_core/qb-core.",
+          "^2Qbox:^7 morto, ultimo respiro e ammanettato vengono letti una volta e poi seguiti tramite l'evento di Qbox: nessuna chiamata a qbx_core mentre le prese sono in corso.",
+          "^2QBCore:^7 valori singoli tramite il GetMetaData del giocatore, mai l'intero giocatore né l'oggetto core.",
+          "^2Client:^7 i controlli che giravano a ogni frame camminando mano nella mano riusano la risposta per 250 ms.",
+          "^3Hai modificato bridge/server.lua? Prendi quello nuovo e rimetti le tue righe in Bridge.isBlocked.^7"
+        ],
+        "nl": [
+          "^1BELANGRIJK:^7 ^3verhelpt een serverhapering op Qbox- (qbx_core) en QBCore-servers (qb-core).^7 De frameworkcontrole kopieerde twee keer per seconde het hele core-object en de speler voor elke speler die een hand vasthield, wat de servertijd van utk_handhold en qbx_core/qb-core verhoogde.",
+          "^2Qbox:^7 dood, laatste adem en geboeid worden één keer gelezen en daarna gevolgd via Qbox' eigen event: geen aanroepen naar qbx_core zolang houdgrepen lopen.",
+          "^2QBCore:^7 losse waarden via de eigen GetMetaData van de speler, nooit de hele speler of het core-object.",
+          "^2Client:^7 de controles die elke frame liepen tijdens hand in hand lopen hergebruiken hun antwoord 250 ms.",
+          "^3bridge/server.lua aangepast? Neem het nieuwe bestand en zet je eigen regels terug in Bridge.isBlocked.^7"
+        ],
+        "pl": [
+          "^1WAŻNE:^7 ^3naprawia przycinanie serwera na Qbox (qbx_core) i QBCore (qb-core).^7 Sprawdzanie frameworka kopiowało cały obiekt core i gracza dwa razy na sekundę dla każdego gracza trzymającego rękę, co podnosiło czas serwera utk_handhold i qbx_core/qb-core.",
+          "^2Qbox:^7 śmierć, ostatni oddech i kajdanki są odczytywane raz, a potem śledzone przez własne zdarzenie Qbox: żadnych wywołań qbx_core w trakcie chwytów.",
+          "^2QBCore:^7 pojedyncze wartości przez GetMetaData samego gracza, nigdy cały gracz ani obiekt core.",
+          "^2Klient:^7 sprawdzenia wykonywane w każdej klatce podczas chodzenia za rękę używają odpowiedzi ponownie przez 250 ms.",
+          "^3Zmieniałeś bridge/server.lua? Weź nowy plik i wstaw swoje linie z powrotem do Bridge.isBlocked.^7"
+        ],
+        "ru": [
+          "^1ВАЖНО:^7 ^3исправляет подвисание сервера на Qbox (qbx_core) и QBCore (qb-core).^7 Проверка фреймворка дважды в секунду копировала весь объект core и игрока для каждого держащегося за руки игрока, что повышало серверное время utk_handhold и qbx_core/qb-core.",
+          "^2Qbox:^7 смерть, последний вздох и наручники читаются один раз, а затем отслеживаются через собственное событие Qbox: никаких обращений к qbx_core во время удержаний.",
+          "^2QBCore:^7 отдельные значения через собственный GetMetaData игрока, никогда весь игрок или объект core.",
+          "^2Клиент:^7 проверки, выполнявшиеся каждый кадр при ходьбе за руку, повторно используют ответ в течение 250 мс.",
+          "^3Меняли bridge/server.lua? Возьмите новый файл и верните свои строки в Bridge.isBlocked.^7"
+        ],
+        "cs": [
+          "^1DŮLEŽITÉ:^7 ^3opravuje zasekávání serveru na Qbox (qbx_core) a QBCore (qb-core).^7 Kontrola frameworku kopírovala dvakrát za sekundu celý objekt core a hráče pro každého hráče, který držel ruku, což zvyšovalo serverový čas utk_handhold i qbx_core/qb-core.",
+          "^2Qbox:^7 smrt, poslední dech a pouta se přečtou jednou a pak se sledují vlastní událostí Qboxu: během držení žádná volání qbx_core.",
+          "^2QBCore:^7 jednotlivé hodnoty přes vlastní GetMetaData hráče, nikdy celý hráč ani objekt core.",
+          "^2Klient:^7 kontroly, které běžely každý snímek při chůzi za ruku, znovu používají odpověď po dobu 250 ms.",
+          "^3Upravili jste bridge/server.lua? Vezměte nový a vraťte své řádky do Bridge.isBlocked.^7"
+        ],
+        "sv": [
+          "^1VIKTIGT:^7 ^3åtgärdar serverlagg på Qbox- (qbx_core) och QBCore-servrar (qb-core).^7 Ramverkskontrollen kopierade hela core-objektet och spelaren två gånger i sekunden för varje spelare som höll hand, vilket höjde servertiden för utk_handhold och qbx_core/qb-core.",
+          "^2Qbox:^7 död, sista andetag och handfängsel läses en gång och följs sedan via Qbox egen händelse: inga anrop till qbx_core medan grepp pågår.",
+          "^2QBCore:^7 enskilda värden via spelarens egen GetMetaData, aldrig hela spelaren eller core-objektet.",
+          "^2Klient:^7 kontrollerna som körde varje bildruta när man gick hand i hand återanvänder sitt svar i 250 ms.",
+          "^3Har du ändrat bridge/server.lua? Ta den nya och lägg tillbaka dina egna rader i Bridge.isBlocked.^7"
+        ],
+        "da": [
+          "^1VIGTIGT:^7 ^3retter serverhak på Qbox- (qbx_core) og QBCore-servere (qb-core).^7 Framework-tjekket kopierede hele core-objektet og spilleren to gange i sekundet for hver spiller, der holdt i hånd, hvilket øgede servertiden for utk_handhold og qbx_core/qb-core.",
+          "^2Qbox:^7 død, sidste åndedrag og håndjern læses én gang og følges derefter via Qbox' egen hændelse: ingen kald til qbx_core, mens greb står på.",
+          "^2QBCore:^7 enkelte værdier via spillerens egen GetMetaData, aldrig hele spilleren eller core-objektet.",
+          "^2Klient:^7 tjekkene, der kørte hver frame, mens man gik hånd i hånd, genbruger deres svar i 250 ms.",
+          "^3Har du ændret bridge/server.lua? Tag den nye og sæt dine egne linjer tilbage i Bridge.isBlocked.^7"
+        ],
+        "ro": [
+          "^1IMPORTANT:^7 ^3repară o sacadare a serverului pe Qbox (qbx_core) și QBCore (qb-core).^7 Verificarea framework-ului copia întregul obiect core și jucătorul de două ori pe secundă pentru fiecare jucător care ținea de mână, ceea ce creștea timpul de server al utk_handhold și qbx_core/qb-core.",
+          "^2Qbox:^7 mort, ultima suflare și încătușat se citesc o dată, apoi sunt urmărite prin evenimentul propriu al Qbox: niciun apel către qbx_core cât timp durează prinderile.",
+          "^2QBCore:^7 valori individuale prin propriul GetMetaData al jucătorului, niciodată întregul jucător sau obiectul core.",
+          "^2Client:^7 verificările care rulau la fiecare cadru în timpul mersului de mână își refolosesc răspunsul timp de 250 ms.",
+          "^3Ai modificat bridge/server.lua? Ia fișierul nou și pune-ți liniile înapoi în Bridge.isBlocked.^7"
+        ],
+        "hu": [
+          "^1FONTOS:^7 ^3javít egy szerverakadást Qbox (qbx_core) és QBCore (qb-core) alatt.^7 A keretrendszer-ellenőrzés minden kézen fogó játékosnál másodpercenként kétszer lemásolta a teljes core objektumot és a játékost, ami megemelte az utk_handhold és a qbx_core/qb-core szerveridejét.",
+          "^2Qbox:^7 a halott, utolsó lehelet és megbilincselt értékek egyszer kerülnek beolvasásra, utána a Qbox saját eseménye követi őket: fogás közben nincs hívás a qbx_core felé.",
+          "^2QBCore:^7 egyedi értékek a játékos saját GetMetaData függvényén át, soha nem a teljes játékos vagy core objektum.",
+          "^2Kliens:^7 a kézen fogva sétálás közben minden képkockán futó ellenőrzések 250 ms-ig újrahasználják a választ.",
+          "^3Módosítottad a bridge/server.lua fájlt? Vedd az újat, és tedd vissza a saját soraidat a Bridge.isBlocked-ba.^7"
+        ],
+        "zh-cn": [
+          "^1重要：^7^3修复 Qbox (qbx_core) 和 QBCore (qb-core) 服务器上的卡顿。^7框架检查此前会为每个牵手的玩家每秒两次复制整个 core 对象和玩家，推高 utk_handhold 与 qbx_core/qb-core 的服务器耗时。",
+          "^2Qbox：^7死亡、濒死和手铐状态只读取一次，之后通过 Qbox 自身的事件跟随：牵手期间不再调用 qbx_core。",
+          "^2QBCore：^7通过玩家自己的 GetMetaData 逐个读取单值，绝不复制整个玩家或 core 对象。",
+          "^2客户端：^7牵手行走时每帧运行的检查现在会在 250 毫秒内复用结果。",
+          "^3修改过 bridge/server.lua？请换用新文件，并把你自己的代码加回 Bridge.isBlocked。^7"
+        ],
+        "ar": [
+          "^1مهم:^7 ^3يصلح تقطّع الخادم على Qbox (qbx_core) وQBCore (qb-core).^7 كان فحص إطار العمل ينسخ كائن core كاملًا واللاعب مرتين في الثانية لكل لاعب يمسك يدًا، مما رفع وقت الخادم لـ utk_handhold وqbx_core/qb-core.",
+          "^2Qbox:^7 حالات الموت والرمق الأخير والتقييد تُقرأ مرة واحدة ثم تُتابَع عبر حدث Qbox نفسه: لا استدعاءات لـ qbx_core أثناء الإمساك.",
+          "^2QBCore:^7 قيم مفردة عبر GetMetaData الخاص باللاعب، ولا يُنسخ اللاعب كاملًا أو كائن core أبدًا.",
+          "^2العميل:^7 الفحوص التي كانت تعمل كل إطار أثناء المشي يدًا بيد تعيد استخدام نتيجتها لمدة 250 مللي ثانية.",
+          "^3هل عدّلت bridge/server.lua؟ خذ الملف الجديد وأعد أسطرك إلى Bridge.isBlocked.^7"
+        ]
+      }
+    },
     {
       "version": "1.1.0",
       "changes": {

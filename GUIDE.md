@@ -6,7 +6,7 @@ face to face.
 Nothing is attached and nobody is frozen. Both players keep walking on their own, the hands follow them, every player
 around sees the hold, and a hold that is pulled too far lets go and comes back by itself.
 
-Version 1.1.0. Standalone: no framework is required.
+Version 1.1.1. Standalone: no framework is required.
 
 ## Contents
 
@@ -440,8 +440,12 @@ Config.BlockingStates = {
 
 ### Way 2: `Bridge.isBlocked` in `bridge/server.lua`
 
-Return `true` to refuse. It is asked when a hold starts or joins, and twice a second for each player in a hold, so
-keep it cheap: no database queries, no waiting.
+Return `true` to refuse. It is asked when a hold starts or joins, and at most every 2 seconds for each player in a
+hold or holding a hand out. Keep it cheap: no database queries, no waiting, and ask other resources for single
+values. Every call to another resource's export copies what it returns, so never fetch a whole player or core object
+here: on Qbox, `exports.qbx_core:GetMetadata(source, 'isdead')` costs a fraction of `GetPlayer(source)`, and the
+shipped Qbox check keeps its values and follows `qbx_core:server:onSetMetaData`. Qbox also answers to the name
+`qb-core`, so check `qbx_core` first.
 
 ### Way 3: `setBlocked` from your own resource
 
@@ -452,9 +456,9 @@ No file of this resource is touched. See [section 8](#8-using-it-from-your-own-r
 | Framework | What to do |
 |---|---|
 | None | Nothing. |
-| QBCore | Nothing: dead, last stand and handcuffed are read from the player's metadata. |
-| Qbox | Nothing: the same three. |
-| ESX | Handcuffs of esx_policejob are covered by the state bag `isHandcuffed`. For esx_death add the example below. |
+| QBCore | Nothing: dead, last stand and handcuffed are read from the player's metadata, one value at a time (the player is fetched once per character). |
+| Qbox | Nothing: the same three, read once per character and then followed through Qbox's own change event. |
+| ESX | Nothing: esx_death publishes the state bag `isDead` and esx_policejob `isHandcuffed`, both in `Config.BlockingStates`. |
 | ox_core | Death is covered by the state bag `isDead`. Add the keys of your cuff script. |
 | Your own | Way 1, 2 or 3. |
 
@@ -463,35 +467,38 @@ were written against each framework's public source.
 
 The examples go into `Bridge.isBlocked(source)`, above its last `return false`.
 
-#### Example: ESX with esx_death
+#### Example: ESX, an unemployed player may not (a rule on the job)
+
+Do not ask es_extended for the player here: `getSharedObject()` and `GetPlayerFromId` copy the whole shared object
+and player, with all their functions, on every check. Keep the job from ESX's own events instead. These lines go
+above `Bridge.isBlocked`:
 
 ```lua
-if started('esx_death') then
-    local ok, dead = pcall(function() return exports.esx_death:IsDead(source) end)
-    if ok and dead then return true end
-end
+local esxJob = {} -- player → job name, from ESX's own events
+AddEventHandler('esx:playerLoaded', function(player, xPlayer) esxJob[tonumber(player)] = xPlayer.job and xPlayer.job.name end)
+AddEventHandler('esx:setJob', function(player, job) esxJob[tonumber(player)] = job and job.name end)
+AddEventHandler('esx:playerDropped', function(player) esxJob[tonumber(player)] = nil end)
 ```
 
-#### Example: ESX, an unemployed player may not (any rule on xPlayer)
+and this one inside it:
 
 ```lua
-if started('es_extended') then
-    local ok, blocked = pcall(function()
-        local xPlayer = exports.es_extended:getSharedObject().GetPlayerFromId(source)
-        return xPlayer ~= nil and xPlayer.getJob().name == 'unemployed'
-    end)
-    if ok and blocked then return true end
-end
+if esxJob[source] == 'unemployed' then return true end
 ```
+
+Players who were already on the server when utk_handhold started are known from their next job change or login.
 
 #### Example: QBCore or Qbox, more metadata
 
-Both are checked already. To add something of your own, extend the line inside their blocks:
+Both are checked already. To block on another metadata value, add its key to `FLAGS` at the top of
+`bridge/server.lua`. Any value but `nil`, `false` and `0` blocks, so a number such as `injail` works as well:
 
 ```lua
-return meta ~= nil and (meta.isdead == true or meta.inlaststand == true or meta.ishandcuffed == true
-    or (tonumber(meta.injail) or 0) > 0)
+local FLAGS = { 'isdead', 'inlaststand', 'ishandcuffed', 'injail' }
 ```
+
+An added key is kept and followed like the three shipped ones: nothing more while holds run on Qbox, one small call
+more per check on QBCore.
 
 #### Example: a framework of your own
 
@@ -511,7 +518,9 @@ Always check that the other resource is started and wrap the call in `pcall`, as
 ### The client side
 
 `Bridge.isBusy()` in `bridge/client.lua` is the same question for the player's own keys and menu. It only keeps the
-menu honest: the server decides. Fill it in for things only your client scripts know.
+menu honest: the server decides. Fill it in for things only your client scripts know. It is asked on every key press
+and menu choice, and at most every 250 ms while a hold walks or a target menu is open, so keep it to single values
+like the two below.
 
 ```lua
 function Bridge.isBusy()
