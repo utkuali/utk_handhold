@@ -6,7 +6,7 @@ face to face.
 Nothing is attached and nobody is frozen. Both players keep walking on their own, the hands follow them, every player
 around sees the hold, and a hold that is pulled too far lets go and comes back by itself.
 
-Version 1.1.1. Standalone: no framework is required.
+Version 1.1.2. Standalone: no framework is required.
 
 ## Contents
 
@@ -106,6 +106,7 @@ Good to know:
 | `Config.PlayerSettings` | on, `handhold` | The `/handhold` panel for each player's own ring. `enabled = false`: no command, everyone sees the server's look. |
 | `Config.Target` | `'auto'` | Where the menu on another player lives. See [section 5](#5-interaction-target-systems). |
 | `Config.HandMarker` | `true` | A marker on a held-out hand, with the key to take it. `false`: nothing is drawn and nothing runs for it. |
+| `Config.HandMarkerHide` | `3` | Seconds after which the built-in marker's key and "Take hand" fade out; the diamond stays. They show again when the hand comes back into reach. `0` or `false`: they stay as long as the hand is in reach. |
 | `Config.KeyGuide` | `'auto'` | How the firm-grip and front keys are shown. See [section 6](#6-key-guide). |
 | `Config.Keys` | G, H, J, O | Default keys. A default only reaches players who never had the binding. `''` leaves a key unbound. |
 | `Config.DefaultWalk` | `true` | The game's default walk style while holding, so that two players keep one pace; their own style comes back after. |
@@ -661,9 +662,10 @@ if GetResourceState('utk_handhold') == 'started' and exports.utk_handhold:isHold
 
 ## 10. Licence and support
 
-See `LICENSE`. In short: the product is for your own servers under the Cfx.re account it was bought for. You may edit
-the files in `config`, `locales` and `bridge`. You may not resell, share or redistribute any part of it, and you may
-not change or reverse engineer the protected files.
+See `LICENSE`. In short: one purchase is a permanent licence for the servers you run under the Cfx.re account it was
+bought for, with technical support. You may edit the files in `config`, `locales` and `bridge`. You may not resell,
+share or redistribute any part of it, change or reverse engineer the protected files, or use it to train AI tools.
+It follows Rockstar's Creator Platform License Agreement (https://fivem.net/terms), which applies where they differ.
 
 When asking for support, include: the version, your server artifact, your framework and target system with versions,
 the start order, and the server and F8 console errors.

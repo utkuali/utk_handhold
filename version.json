@@ -1,7 +1,131 @@
 {
-  "latest": "1.1.1",
+  "latest": "1.1.2",
   "url": "https://portal.cfx.re/assets/granted-assets",
   "releases": [
+    {
+      "version": "1.1.2",
+      "changes": {
+        "en": [
+          "^3Client performance update and one new option.^7 Locales and bridge are the same as in 1.1.1.",
+          "^2New:^7 Config.HandMarkerHide (seconds, default 3) fades out the key and \"Take hand\" of the built-in hand marker after that long; the diamond stays. 0 or false keeps them shown. Keeping your own config.lua? Add Config.HandMarkerHide = 3 to it, or nothing changes.",
+          "^2Client:^7 other players' holds and held-out hands are no longer read from state bags twice a second. A player's bags are read once when they come within Config.SyncDistance, then followed through change handlers. With nobody holding hands, no player state is read.",
+          "^2Built-in rings:^7 the countdown rings round two hands reaching for each other update the page only when they move or run down, not every frame.",
+          "^2Joined holds:^7 a little less work every frame on each machine that draws them. What is drawn is unchanged."
+        ],
+        "tr": [
+          "^3İstemci performans güncellemesi ve bir yeni ayar.^7 locales ve bridge dosyaları 1.1.1 ile aynı.",
+          "^2Yeni:^7 Config.HandMarkerHide (saniye, varsayılan 3) dahili el işaretçisindeki tuşu ve \"Elini Tut\" yazısını bu süreden sonra soldurur; elmas yerinde kalır. 0 veya false ile görünür kalırlar. Kendi config.lua dosyanızı mı kullanıyorsunuz? Config.HandMarkerHide = 3 satırını ekleyin, yoksa hiçbir şey değişmez.",
+          "^2İstemci:^7 diğer oyuncuların tutuşları ve uzatılan elleri artık saniyede iki kez state bag'lerden okunmuyor. Bir oyuncunun bag'leri Config.SyncDistance içine girdiğinde bir kez okunur, sonra değişiklik dinleyicileriyle takip edilir. Kimse el ele tutuşmuyorken hiçbir oyuncu durumu okunmaz.",
+          "^2Dahili halkalar:^7 birbirine uzanan iki elin etrafındaki geri sayım halkaları sayfayı her karede değil, yalnızca hareket ettiklerinde veya azaldıklarında günceller.",
+          "^2Süren tutuşlar:^7 bunları çizen her makinede her karede biraz daha az iş yapılır. Çizilen hiçbir şey değişmez."
+        ],
+        "de": [
+          "^3Client-Leistungsupdate und eine neue Option.^7 locales und bridge sind dieselben wie in 1.1.1.",
+          "^2Neu:^7 Config.HandMarkerHide (Sekunden, Standard 3) blendet Taste und „Hand nehmen“ der eingebauten Handmarkierung nach dieser Zeit aus; die Raute bleibt. 0 oder false lässt sie sichtbar. Eigene config.lua behalten? Füge Config.HandMarkerHide = 3 hinzu, sonst ändert sich nichts.",
+          "^2Client:^7 die Griffe und ausgestreckten Hände anderer Spieler werden nicht mehr zweimal pro Sekunde aus State Bags gelesen. Die Bags eines Spielers werden einmal gelesen, wenn er in Config.SyncDistance kommt, und danach über Change-Handler verfolgt. Hält niemand Hände, wird kein Spielerzustand gelesen.",
+          "^2Eingebaute Ringe:^7 die Countdown-Ringe um zwei Hände, die sich nach einander ausstrecken, aktualisieren die Seite nur noch, wenn sie sich bewegen oder ablaufen, nicht mehr jeden Frame.",
+          "^2Bestehende Griffe:^7 etwas weniger Arbeit pro Frame auf jedem Rechner, der sie zeichnet. Was gezeichnet wird, bleibt gleich."
+        ],
+        "fr": [
+          "^3Mise à jour des performances client et une nouvelle option.^7 locales et bridge sont identiques à la 1.1.1.",
+          "^2Nouveau :^7 Config.HandMarkerHide (secondes, 3 par défaut) fait disparaître la touche et « Prendre la main » du marqueur de main intégré après ce délai ; le losange reste. 0 ou false les garde affichés. Vous gardez votre config.lua ? Ajoutez-y Config.HandMarkerHide = 3, sinon rien ne change.",
+          "^2Client :^7 les prises et les mains tendues des autres joueurs ne sont plus lues dans les state bags deux fois par seconde. Les bags d'un joueur sont lus une fois quand il entre dans Config.SyncDistance, puis suivis par des gestionnaires de changement. Quand personne ne se tient la main, aucun état de joueur n'est lu.",
+          "^2Anneaux intégrés :^7 les anneaux de compte à rebours autour de deux mains qui se cherchent ne mettent à jour la page que lorsqu'ils bougent ou diminuent, plus à chaque image.",
+          "^2Prises en cours :^7 un peu moins de travail à chaque image sur chaque machine qui les dessine. Ce qui est dessiné ne change pas."
+        ],
+        "es": [
+          "^3Actualización de rendimiento del cliente y una opción nueva.^7 locales y bridge son iguales que en la 1.1.1.",
+          "^2Nuevo:^7 Config.HandMarkerHide (segundos, 3 por defecto) desvanece la tecla y «Tomar la mano» del marcador de mano integrado tras ese tiempo; el rombo se queda. 0 o false los mantiene visibles. ¿Conservas tu config.lua? Añade Config.HandMarkerHide = 3, o no cambia nada.",
+          "^2Cliente:^7 los agarres y las manos tendidas de otros jugadores ya no se leen de los state bags dos veces por segundo. Los bags de cada jugador se leen una vez cuando entra en Config.SyncDistance y después se siguen con manejadores de cambios. Si nadie se está dando la mano, no se lee ningún estado de jugador.",
+          "^2Anillos integrados:^7 los anillos de cuenta atrás alrededor de dos manos que se buscan actualizan la página solo cuando se mueven o se consumen, no en cada fotograma.",
+          "^2Agarres unidos:^7 algo menos de trabajo en cada fotograma en cada equipo que los dibuja. Lo que se dibuja no cambia."
+        ],
+        "pt-br": [
+          "^3Atualização de desempenho do cliente e uma nova opção.^7 locales e bridge são os mesmos da 1.1.1.",
+          "^2Novo:^7 Config.HandMarkerHide (segundos, padrão 3) apaga a tecla e \"Pegar na mão\" do marcador de mão embutido depois desse tempo; o losango fica. 0 ou false os mantém visíveis. Vai manter seu config.lua? Adicione Config.HandMarkerHide = 3, senão nada muda.",
+          "^2Cliente:^7 as mãos dadas e as mãos estendidas de outros jogadores não são mais lidas dos state bags duas vezes por segundo. Os bags de cada jogador são lidos uma vez quando ele entra em Config.SyncDistance e depois acompanhados por handlers de mudança. Quando ninguém está de mãos dadas, nenhum estado de jogador é lido.",
+          "^2Anéis embutidos:^7 os anéis de contagem regressiva em volta de duas mãos que se procuram atualizam a página só quando se movem ou diminuem, não a cada quadro.",
+          "^2Mãos dadas:^7 um pouco menos de trabalho a cada quadro em cada máquina que as desenha. O que é desenhado não muda."
+        ],
+        "it": [
+          "^3Aggiornamento delle prestazioni del client e una nuova opzione.^7 locales e bridge sono gli stessi della 1.1.1.",
+          "^2Novità:^7 Config.HandMarkerHide (secondi, predefinito 3) fa sparire il tasto e «Prendi la mano» dell'indicatore della mano integrato dopo quel tempo; il rombo resta. 0 o false li tiene visibili. Tieni il tuo config.lua? Aggiungi Config.HandMarkerHide = 3, altrimenti non cambia nulla.",
+          "^2Client:^7 le prese e le mani tese degli altri giocatori non vengono più lette dagli state bag due volte al secondo. Gli state bag di un giocatore vengono letti una volta quando entra in Config.SyncDistance e poi seguiti tramite handler di modifica. Se nessuno si tiene per mano, non viene letto alcuno stato dei giocatori.",
+          "^2Anelli integrati:^7 gli anelli del conto alla rovescia attorno a due mani che si cercano aggiornano la pagina solo quando si muovono o si accorciano, non a ogni frame.",
+          "^2Prese in corso:^7 un po' meno lavoro a ogni frame su ogni macchina che le disegna. Ciò che viene disegnato non cambia."
+        ],
+        "nl": [
+          "^3Prestatie-update voor de client en één nieuwe optie.^7 locales en bridge zijn hetzelfde als in 1.1.1.",
+          "^2Nieuw:^7 Config.HandMarkerHide (seconden, standaard 3) laat de toets en \"Hand pakken\" van de ingebouwde handmarkering na die tijd vervagen; de ruit blijft. 0 of false houdt ze zichtbaar. Houd je je eigen config.lua? Voeg Config.HandMarkerHide = 3 toe, anders verandert er niets.",
+          "^2Client:^7 de handgrepen en uitgestoken handen van andere spelers worden niet meer twee keer per seconde uit state bags gelezen. De bags van een speler worden één keer gelezen wanneer die binnen Config.SyncDistance komt en daarna gevolgd via change handlers. Houdt niemand handen vast, dan wordt geen spelerstatus gelezen.",
+          "^2Ingebouwde ringen:^7 de aftelringen rond twee handen die naar elkaar reiken, werken de pagina alleen bij als ze bewegen of aflopen, niet meer elke frame.",
+          "^2Lopende handgrepen:^7 iets minder werk per frame op elke machine die ze tekent. Wat getekend wordt, blijft gelijk."
+        ],
+        "pl": [
+          "^3Aktualizacja wydajności klienta i jedna nowa opcja.^7 locales i bridge są takie same jak w 1.1.1.",
+          "^2Nowość:^7 Config.HandMarkerHide (sekundy, domyślnie 3) wygasza klawisz i „Weź za rękę” wbudowanego znacznika dłoni po tym czasie; romb zostaje. 0 lub false zostawia je widoczne. Zostawiasz swój config.lua? Dodaj Config.HandMarkerHide = 3, inaczej nic się nie zmieni.",
+          "^2Klient:^7 trzymanie się za ręce i wyciągnięte dłonie innych graczy nie są już odczytywane ze state bagów dwa razy na sekundę. State bagi gracza są odczytywane raz, gdy wejdzie w zasięg Config.SyncDistance, a potem śledzone przez handlery zmian. Gdy nikt nie trzyma się za ręce, nie jest odczytywany żaden stan graczy.",
+          "^2Wbudowane pierścienie:^7 pierścienie odliczania wokół dwóch dłoni sięgających ku sobie odświeżają stronę tylko wtedy, gdy się przesuwają lub kurczą, a nie w każdej klatce.",
+          "^2Trzymanie się za ręce:^7 nieco mniej pracy w każdej klatce na każdym komputerze, który je rysuje. To, co jest rysowane, się nie zmienia."
+        ],
+        "ru": [
+          "^3Обновление производительности клиента и одна новая настройка.^7 locales и bridge те же, что в 1.1.1.",
+          "^2Новое:^7 Config.HandMarkerHide (секунды, по умолчанию 3) через это время скрывает клавишу и «Взять за руку» у встроенной метки руки; ромб остаётся. 0 или false оставляют их видимыми. Оставляете свой config.lua? Добавьте Config.HandMarkerHide = 3, иначе ничего не изменится.",
+          "^2Клиент:^7 хваты и протянутые руки других игроков больше не читаются из state bags дважды в секунду. Bags игрока читаются один раз, когда он входит в Config.SyncDistance, а затем отслеживаются через обработчики изменений. Когда никто не держится за руки, состояние игроков не читается вовсе.",
+          "^2Встроенные кольца:^7 кольца обратного отсчёта вокруг двух тянущихся друг к другу рук обновляют страницу только при движении или убывании, а не каждый кадр.",
+          "^2Хваты:^7 чуть меньше работы в каждом кадре на каждой машине, которая их рисует. То, что рисуется, не меняется."
+        ],
+        "cs": [
+          "^3Aktualizace výkonu klienta a jedna nová volba.^7 locales a bridge jsou stejné jako v 1.1.1.",
+          "^2Novinka:^7 Config.HandMarkerHide (sekundy, výchozí 3) po této době skryje klávesu a „Vzít za ruku“ u vestavěné značky ruky; kosočtverec zůstane. 0 nebo false je nechá viditelné. Necháváte si svůj config.lua? Přidejte Config.HandMarkerHide = 3, jinak se nic nezmění.",
+          "^2Klient:^7 držení rukou a natažené ruce ostatních hráčů se už nečtou ze state bagů dvakrát za sekundu. State bagy hráče se přečtou jednou, když se dostane do Config.SyncDistance, a pak se sledují přes handlery změn. Když se nikdo nedrží za ruce, nečte se žádný stav hráčů.",
+          "^2Vestavěné kroužky:^7 odpočítávací kroužky kolem dvou rukou, které se k sobě natahují, aktualizují stránku jen při pohybu nebo ubývání, ne v každém snímku.",
+          "^2Držení rukou:^7 o něco méně práce v každém snímku na každém počítači, který ho kreslí. To, co se kreslí, se nemění."
+        ],
+        "sv": [
+          "^3Prestandauppdatering för klienten och ett nytt alternativ.^7 locales och bridge är desamma som i 1.1.1.",
+          "^2Nytt:^7 Config.HandMarkerHide (sekunder, standard 3) tonar ut tangenten och \"Ta handen\" på den inbyggda handmarkören efter så lång tid; romben stannar. 0 eller false låter dem synas. Behåller du din egen config.lua? Lägg till Config.HandMarkerHide = 3, annars ändras inget.",
+          "^2Klient:^7 andra spelares handgrepp och utsträckta händer läses inte längre från state bags två gånger per sekund. En spelares bags läses en gång när hen kommer inom Config.SyncDistance och följs sedan via ändringshanterare. När ingen håller hand läses inget spelartillstånd alls.",
+          "^2Inbyggda ringar:^7 nedräkningsringarna runt två händer som sträcker sig mot varandra uppdaterar sidan bara när de flyttas eller går ner, inte varje bildruta.",
+          "^2Pågående handgrepp:^7 lite mindre arbete varje bildruta på varje dator som ritar dem. Det som ritas är oförändrat."
+        ],
+        "da": [
+          "^3Ydelsesopdatering til klienten og én ny indstilling.^7 locales og bridge er de samme som i 1.1.1.",
+          "^2Nyt:^7 Config.HandMarkerHide (sekunder, standard 3) toner tasten og \"Tag hånden\" på den indbyggede håndmarkør ud efter så lang tid; ruden bliver. 0 eller false lader dem blive vist. Beholder du din egen config.lua? Tilføj Config.HandMarkerHide = 3, ellers ændres intet.",
+          "^2Klient:^7 andre spilleres håndgreb og udstrakte hænder læses ikke længere fra state bags to gange i sekundet. En spillers bags læses én gang, når spilleren kommer inden for Config.SyncDistance, og følges derefter via ændringshandlere. Når ingen holder i hånd, læses ingen spillertilstand.",
+          "^2Indbyggede ringe:^7 nedtællingsringene om to hænder, der rækker mod hinanden, opdaterer siden kun når de flytter sig eller løber ned, ikke hver frame.",
+          "^2Igangværende håndgreb:^7 lidt mindre arbejde i hvert billede på hver maskine, der tegner dem. Det, der tegnes, er uændret."
+        ],
+        "ro": [
+          "^3Actualizare de performanță pentru client și o opțiune nouă.^7 locales și bridge sunt aceleași ca în 1.1.1.",
+          "^2Nou:^7 Config.HandMarkerHide (secunde, implicit 3) estompează tasta și „Ia de mână” ale marcajului de mână integrat după acest timp; rombul rămâne. 0 sau false le păstrează vizibile. Vă păstrați propriul config.lua? Adăugați Config.HandMarkerHide = 3, altfel nu se schimbă nimic.",
+          "^2Client:^7 mâinile ținute și mâinile întinse ale altor jucători nu mai sunt citite din state bags de două ori pe secundă. State bag-urile unui jucător sunt citite o dată când intră în Config.SyncDistance, apoi urmărite prin handlere de schimbare. Când nimeni nu se ține de mână, nu se citește nicio stare de jucător.",
+          "^2Inele integrate:^7 inelele de numărătoare inversă din jurul a două mâini care se caută actualizează pagina doar când se mișcă sau scad, nu la fiecare cadru.",
+          "^2Mâini ținute:^7 ceva mai puțină muncă la fiecare cadru pe fiecare mașină care le desenează. Ce se desenează nu se schimbă."
+        ],
+        "hu": [
+          "^3Kliens teljesítményfrissítés és egy új beállítás.^7 A locales és a bridge ugyanaz, mint az 1.1.1-ben.",
+          "^2Új:^7 a Config.HandMarkerHide (másodperc, alapértelmezés 3) ennyi idő után elhalványítja a beépített kézjelölő billentyűjét és a „Kéz megfogása” feliratot; a rombusz marad. 0 vagy false esetén láthatók maradnak. Megtartod a saját config.lua fájlodat? Add hozzá a Config.HandMarkerHide = 3 sort, különben nem változik semmi.",
+          "^2Kliens:^7 más játékosok kézfogásait és kinyújtott kezeit már nem olvassa másodpercenként kétszer a state bagekből. Egy játékos bagjeit egyszer olvassa be, amikor a Config.SyncDistance távolságon belülre ér, utána változáskezelőkön keresztül követi. Ha senki sem fogja más kezét, semmilyen játékosállapotot nem olvas.",
+          "^2Beépített gyűrűk:^7 az egymás felé nyúló két kéz körüli visszaszámláló gyűrűk csak akkor frissítik az oldalt, ha elmozdulnak vagy fogynak, nem minden képkockán.",
+          "^2Kézfogások:^7 valamivel kevesebb munka minden képkockán minden gépen, amely kirajzolja őket. A kirajzolt kép nem változik."
+        ],
+        "zh-cn": [
+          "^3客户端性能更新，以及一个新选项。^7 locales 和 bridge 与 1.1.1 相同。",
+          "^2新增：^7 Config.HandMarkerHide（秒，默认 3）会在该时间后淡出内置手部标记上的按键和“牵手”；菱形保留。设为 0 或 false 则一直显示。继续使用自己的 config.lua？请加入 Config.HandMarkerHide = 3，否则不会有任何变化。",
+          "^2客户端：^7不再每秒两次从 state bag 读取其他玩家的牵手和伸出的手。每个玩家的 bag 只在其进入 Config.SyncDistance 范围时读取一次，之后通过变更处理器跟踪。没有人牵手时，不读取任何玩家状态。",
+          "^2内置圆环：^7两只伸向对方的手周围的倒计时圆环只在移动或减少时更新页面，不再每帧更新。",
+          "^2牵手中：^7绘制牵手的每台机器每帧的工作量略有减少。绘制的内容没有变化。"
+        ],
+        "ar": [
+          "^3تحديث لأداء العميل وخيار جديد واحد.^7 ملفات locales وbridge كما هي في 1.1.1.",
+          "^2جديد:^7 يُخفي Config.HandMarkerHide (بالثواني، الافتراضي 3) المفتاح وعبارة \"أمسك اليد\" في علامة اليد المدمجة بعد هذه المدة؛ ويبقى المعيّن ظاهرًا. القيمة 0 أو false تُبقيهما ظاهرين. هل تحتفظ بملف config.lua الخاص بك؟ أضف Config.HandMarkerHide = 3، وإلا فلن يتغير شيء.",
+          "^2العميل:^7 لم تعد إمساكات اللاعبين الآخرين وأيديهم الممدودة تُقرأ من state bags مرتين في الثانية. تُقرأ bags كل لاعب مرة واحدة عند دخوله ضمن Config.SyncDistance، ثم تُتابَع عبر معالجات التغيير. عندما لا يمسك أحد بيد أحد، لا تُقرأ أي حالة للاعبين.",
+          "^2الحلقات المدمجة:^7 حلقات العد التنازلي حول اليدين الممدودتين نحو بعضهما تحدّث الصفحة فقط عندما تتحرك أو تتناقص، وليس في كل إطار.",
+          "^2الإمساكات القائمة:^7 عمل أقل قليلًا في كل إطار على كل جهاز يرسمها. ما يُرسم لم يتغير."
+        ]
+      }
+    },
     {
       "version": "1.1.1",
       "changes": {
