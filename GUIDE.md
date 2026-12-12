@@ -1,7 +1,7 @@
 # utk_handhold
 
-Players hold each other while they stand, walk and run: hand in hand in rows and rings of any size, and both hands
-face to face.
+Players hold each other while they stand, walk and run: hand in hand in rows and rings of any size, both hands face to
+face, and an arm round the other's waist or shoulders.
 
 Nothing is attached and nobody is frozen. Both players keep walking on their own, the hands follow them, every player
 around sees the hold, and a hold that is pulled too far lets go and comes back by itself.
@@ -62,7 +62,7 @@ marker, countdown rings and key guide, and every hold is available.
 | `locales/*.lua` | Every word a player reads | no |
 | `bridge/client.lua` | Target systems, key guide, "is this player busy" on the client | no |
 | `bridge/server.lua` | Who may not hold anyone | no |
-| `client`, `server`, `shared` | The script itself | yes |
+| `client`, `server`, `shared`, `modules` | The script itself | yes |
 
 **Updating:** keep your own copies of `config/`, `locales/` and `bridge/`, replace the folder, and carry your changes
 over.
@@ -73,12 +73,17 @@ Every player can rebind the keys in Settings > Key Bindings > FiveM.
 
 | Key | Default | What it does |
 |---|---|---|
-| Hand | G | **Tap:** take a hand held out next to you; or take your own held-out hand back; or, while holding, let go of everyone; or hold a hand out. **Hold for half a second:** next to a player, the built-in menu on them (both hands, take hand, let go); or, while holding someone with a hand still free, hold that hand out for the next player. |
+| Hand | G | **Tap:** accept an arm round you offered by a player next to you, or take back your own offer (see `Config.HoldStart`); take a hand held out next to you; or take your own held-out hand back; or, while holding, let go of everyone; or hold a hand out. **Hold for half a second:** next to a player, the built-in menu on them (both hands, take hand, an arm round them, let go); or, while holding someone with a hand still free, hold that hand out for the next player. |
 | Firm grip | H | While two hold one hand each: the first leads the second by the hand. The hold bears more and the leading arm may trail far behind. For as long as the second presses nothing themselves, they keep their place beside the first on their own: level while walking, stopping beside them, and turning with them when they turn or step aside on the spot. If it comes apart on a sharp turn, the second is drawn back and it joins again. |
 | Front | J | While two hold one hand each: both hands face to face, and back to side by side. |
+| Waist | none | Next to a player: your arm round their waist. |
+| Shoulders | none | Next to a player: your arm round their shoulders. |
 | Menu | O | Built-in target only: the same menu, also while holding someone. Wheel or arrows move, E, Enter or a click chooses, Esc, Backspace or a right click closes. |
 
-The menu on another player offers **Take hand**, **Hold both hands** and **Let go**, each only while it can be done.
+The menu on another player offers **Take hand**, **Hold both hands**, **Arm round waist**, **Arm round shoulders** and
+**Let go**, each only while it can be done, and on a player who offers you an arm round you, **Accept**. The two arms
+round someone have no key by default: a player who wants one sets it in the key settings, or you set a default in
+`Config.Keys`.
 
 Good to know:
 
@@ -87,8 +92,17 @@ Good to know:
   a few seconds the hold can come back, and it joins again by itself once the two stand right.
 - **Some things end a hold at once:** letting go, a vehicle, death, being blocked (cuffed and so on), changing routing
   bucket, or being far away.
-- **No consent prompt.** A held-out hand is simply taken. The other player ends the hold with the hand key, with Let
-  go in the menu, or by walking off.
+- **An arm round someone.** One player puts an arm round the other's waist or shoulders, and both keep walking on
+  their own. It wants the two close and side by side: when one walks ahead, falls behind or steps away, the arm comes
+  off, and it goes back on by itself once they stand right again. The hand on a shoulder really rests on it: when it
+  cannot, the arm comes away cleanly, and a ring on the shoulder shows how close it is to going back on.
+- **Direct or offered.** By default an arm round someone goes on as soon as it is chosen. With `Config.HoldStart` you
+  can make either of the two an offer instead: the other player sees the hand key with **Accept** and presses it, or
+  chooses Accept in the menu on the one who offers, and only then does the arm go round them. The one who offers sees
+  the same key with **Cancel offer**. An offer nobody answers is gone after `Config.AskTime` seconds, or when the two
+  walk apart.
+- **No consent prompt for hands.** A held-out hand is simply taken, and an arm round someone that is not offered goes
+  on the same way. The other player ends any hold with the hand key, with Let go in the menu, or by walking off.
 - **Shoes of any height.** Heels lift a ped. In a hand in hand or front hold the two hands are brought to one height.
 - **One pace.** While a player holds someone, their ped walks in the game's default walk style, so that two players
   with different walk styles keep together. Their own style comes back when they let go (`Config.DefaultWalk`).
@@ -108,24 +122,26 @@ Good to know:
 | `Config.HandMarker` | `true` | A marker on a held-out hand, with the key to take it. `false`: nothing is drawn and nothing runs for it. |
 | `Config.HandMarkerHide` | `3` | Seconds after which the built-in marker's key and "Take hand" fade out; the diamond stays. They show again when the hand comes back into reach. `0` or `false`: they stay as long as the hand is in reach. |
 | `Config.KeyGuide` | `'auto'` | How the firm-grip and front keys are shown. See [section 6](#6-key-guide). |
-| `Config.Keys` | G, H, J, O | Default keys. A default only reaches players who never had the binding. `''` leaves a key unbound. |
+| `Config.Keys` | G, H, J, O | Default keys. A default only reaches players who never had the binding. `''` leaves a key unbound, as `waist` and `shoulder` are. |
 | `Config.DefaultWalk` | `true` | The game's default walk style while holding, so that two players keep one pace; their own style comes back after. |
 | `Config.SyncDistance` | `50` | Metres within which players see other players' holds. Decided by the server and sent to every player; kept within 15 to 200. |
 | `Config.VersionCheck` | `true` | Ten seconds after the start the server checks once for a newer version and says so in the server console, with what changed, in the language of `Config.Locale`. `false`: no check. |
-| `Config.Holds` | all `true` | Switch `hand`, `front` or `firm` off for everyone. |
+| `Config.Holds` | all `true` | Switch `hand`, `front`, `firm`, `waist` or `shoulder` off for everyone. A hold that is off is not in the menu and has no key. |
+| `Config.HoldStart` | both `'direct'` | How each arm round someone (`waist`, `shoulder`) begins: `'direct'` at once, or `'offer'`: the other player accepts it first. |
+| `Config.AskTime` | `15` | Seconds an offered arm round someone waits for the other player's answer. |
 | `Config.OfferTime` | `45` | Seconds a hand stays held out. |
 | `Config.RecoverTime` | `8` | Seconds a broken hold can come back. |
 | `Config.JoinTime` | `14` | Seconds two players have to step together when a hold begins. |
 | `Config.BlockingStates` | see file | Player state bag keys that mean "cannot hold anyone". See [section 7](#7-frameworks). |
 
-Example: no firm grip, hand key on B, Turkish:
+Example: no firm grip and no arm round the shoulders, hand key on B, the arm round the waist on K, Turkish:
 
 ```lua
 Config.Locale = 'tr'
 
-Config.Keys = { hand = 'B', firm = 'H', front = 'J', menu = 'O' }
+Config.Keys = { hand = 'B', firm = 'H', front = 'J', menu = 'O', waist = 'K', shoulder = '' }
 
-Config.Holds = { hand = true, front = true, firm = false }
+Config.Holds = { hand = true, front = true, firm = false, waist = true, shoulder = false }
 ```
 
 ### Without the built-in UI
@@ -184,7 +200,7 @@ Config.Poses = {
 | `'builtin'` | The resource's own menu, marker, rings and key guide, whatever else the server runs. |
 | `'ox_target'`, `'qb-target'`, `'qtarget'` | That system. |
 | `'custom'` | Your own code in `bridge/client.lua`. See below. |
-| `'none'` | No menu. Hand in hand and the front hold still work with keys. |
+| `'none'` | No menu. Hand in hand and the front hold still work with keys; an arm round someone needs its key (`Config.Keys`). |
 
 The ox_target, qb-target and qtarget versions are ready-made but have not been run on every release of those
 resources. If one changed its exports, adjust its entry in `bridge/client.lua`.
@@ -381,7 +397,9 @@ away. Their comments list the parameters.
 
 ## 6. Key guide
 
-While two players hold one hand each, the firm-grip and front keys are shown. `Config.KeyGuide`:
+While two players hold one hand each, the firm-grip and front keys are shown. While an offered arm round someone waits
+(`Config.HoldStart`), the hand key is shown to both: **Accept** to the one it is offered to, **Cancel offer** to the one
+who offers. `Config.KeyGuide`:
 
 | Value | What is used |
 |---|---|
@@ -549,17 +567,20 @@ exports.utk_handhold:setBlocked(source, true)        -- cannot hold anyone, and 
 exports.utk_handhold:setBlocked(source, false)       -- ...until this
 ```
 
-- `kind` is `'hand'` (default) or `'front'`.
-- `first` is the player in front in a hand hold, and the one the other is brought before in a front hold.
+- `kind` is `'hand'` (default), `'front'`, `'waist'` or `'shoulder'`.
+- `first` is the player in front in a hand hold, the one the other is brought before in a front hold, and the one
+  whose arm goes round the other in a waist or shoulder hold.
 - `held` is false while a hold is apart and may still come back.
 - `startHold` follows the same rules as the keys. It refuses with `'same'`, `'off'` (that hold is switched off),
-  `'gone'`, `'busy'`, `'far'` (more than 3 m apart) or `'hands'` (no hand free).
+  `'gone'`, `'busy'`, `'far'` (more than 3 m apart) or `'hands'` (no hand free). It begins the hold at once, also
+  one that `Config.HoldStart` offers first: your resource made the choice.
 
 ### Server events
 
 Listen with `AddEventHandler`, never `RegisterNetEvent`, so that no client can fake one.
 
 ```lua
+AddEventHandler('utk_handhold:holdOffered', function(first, second, kind) end)              -- an arm round someone offered (Config.HoldStart), not begun
 AddEventHandler('utk_handhold:holdStarted', function(id, first, second, kind) end)          -- began, not joined yet
 AddEventHandler('utk_handhold:holdJoined',  function(id, first, second, kind) end)          -- joined, first time or again
 AddEventHandler('utk_handhold:holdParted',  function(id, first, second, kind, reason) end)  -- apart, may come back
@@ -567,7 +588,8 @@ AddEventHandler('utk_handhold:holdEnded',   function(id, first, second, kind, re
 ```
 
 Reasons include `letgo`, `lost` (did not come back in time), `distance`, `angle`, `strain`, `wall`, `ragdoll`,
-`vehicle`, `dead`, `busy` and `gone` (left the server), or the one you pass to `endHold` and `endHolds`.
+`vehicle`, `dead`, `busy`, `gone` (left the server) and `miss` (the hand could not stay on the shoulder), or the one
+you pass to `endHold` and `endHolds`.
 
 ### Client exports
 
@@ -655,6 +677,7 @@ if GetResourceState('utk_handhold') == 'started' and exports.utk_handhold:isHold
 | A key does nothing | The player may have it on another key, or an older binding: Settings > Key Bindings > FiveM. |
 | A player cannot hold anyone | They are in a vehicle, dead or blocked. `exports.utk_handhold:canHold(source)` says which. `'busy'` means `Config.BlockingStates`, `Bridge.isBlocked` or `setBlocked`. |
 | The hands join and let go at once | The two stand too far apart or turned away. Step closer. |
+| An arm round someone does not go on, or comes off | The two have to stand close and side by side, facing the same way. Is it on in `Config.Holds`? With `Config.HoldStart = 'offer'` the other player has to accept it first. |
 | Others do not see a hold | OneSync has to be on, and nothing may block state bags. |
 | The key guide does not show | Try `Config.KeyGuide = 'builtin'`. |
 | A player's walk style does not come back after a hold | It is not one of the game's own styles: fill in `Bridge.restoreWalk` (section 5), or set `Config.DefaultWalk = false`. |
