@@ -6,7 +6,7 @@ face to face.
 Nothing is attached and nobody is frozen. Both players keep walking on their own, the hands follow them, every player
 around sees the hold, and a hold that is pulled too far lets go and comes back by itself.
 
-Version 1.1.2. Standalone: no framework is required.
+Version 1.2.0. Standalone: no framework is required.
 
 ## Contents
 
@@ -74,7 +74,7 @@ Every player can rebind the keys in Settings > Key Bindings > FiveM.
 | Key | Default | What it does |
 |---|---|---|
 | Hand | G | **Tap:** take a hand held out next to you; or take your own held-out hand back; or, while holding, let go of everyone; or hold a hand out. **Hold for half a second:** next to a player, the built-in menu on them (both hands, take hand, let go); or, while holding someone with a hand still free, hold that hand out for the next player. |
-| Firm grip | H | While two hold one hand each: the first leads the second by the hand. The hold bears more, the leading arm may trail far behind, and the second walks along with the first for as long as they press nothing themselves. If it comes apart on a sharp turn, the second is drawn back and it joins again. |
+| Firm grip | H | While two hold one hand each: the first leads the second by the hand. The hold bears more and the leading arm may trail far behind. For as long as the second presses nothing themselves, they keep their place beside the first on their own: level while walking, stopping beside them, and turning with them when they turn or step aside on the spot. If it comes apart on a sharp turn, the second is drawn back and it joins again. |
 | Front | J | While two hold one hand each: both hands face to face, and back to side by side. |
 | Menu | O | Built-in target only: the same menu, also while holding someone. Wheel or arrows move, E, Enter or a click chooses, Esc, Backspace or a right click closes. |
 

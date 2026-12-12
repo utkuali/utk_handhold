@@ -1,7 +1,97 @@
 {
-  "latest": "1.1.2",
+  "latest": "1.2.0",
   "url": "https://portal.cfx.re/assets/granted-assets",
   "releases": [
+    {
+      "version": "1.2.0",
+      "changes": {
+        "en": [
+          "^3Firm grip update: walking together, rebuilt.^7 config, locales and bridge are the same as in 1.1.2.",
+          "^2Firm grip:^7 the second player now keeps their place beside the first by themselves: level while walking, stopping beside them without turning round, and turning with them when they turn or step aside on the spot. No more drifting off the line and circling round to line up again.",
+          "^2Also:^7 while the grip is firm the two no longer bump each other off course, small corrections now take effect, and the built-in page loads its files with a version mark, so the game cannot keep an older copy after an update."
+        ],
+        "tr": [
+          "^3Sıkı Tut güncellemesi: birlikte yürüme baştan yapıldı.^7 config, locales ve bridge dosyaları 1.1.2 ile aynı.",
+          "^2Sıkı Tut:^7 ikinci oyuncu artık ilkinin yanındaki yerini kendiliğinden korur: yürürken aynı hizada kalır, ilki durunca arkasını dönmeden yanında durur, ilki yerinde döndüğünde ya da yana adım attığında onunla birlikte döner. Artık hattan kayıp yeniden hizalanmak için etrafında dolanmak yok.",
+          "^2Ayrıca:^7 tutuş sıkıyken iki beden artık birbirini yolundan itmez, küçük düzeltmeler artık etkili olur ve dahili sayfa dosyalarını bir sürüm işaretiyle yükler; böylece oyun bir güncellemeden sonra eski kopyayı tutamaz."
+        ],
+        "de": [
+          "^3Update für den festen Griff: gemeinsames Gehen neu gebaut.^7 config, locales und bridge sind dieselben wie in 1.1.2.",
+          "^2Fester Griff:^7 Der zweite Spieler hält seinen Platz neben dem ersten jetzt von selbst: auf gleicher Höhe beim Gehen, er bleibt neben ihm stehen, ohne sich umzudrehen, und dreht sich mit, wenn der erste sich auf der Stelle dreht oder zur Seite tritt. Kein Abdriften von der Linie und kein Herumlaufen mehr, um sich neu auszurichten.",
+          "^2Außerdem:^7 Bei festem Griff stoßen sich die beiden nicht mehr gegenseitig vom Kurs ab, kleine Korrekturen wirken jetzt, und die eingebaute Seite lädt ihre Dateien mit einer Versionsmarke, damit das Spiel nach einem Update keine alte Kopie behält."
+        ],
+        "fr": [
+          "^3Mise à jour de la prise ferme : la marche à deux refaite.^7 config, locales et bridge sont identiques à la 1.1.2.",
+          "^2Prise ferme :^7 le second joueur garde désormais de lui-même sa place à côté du premier : à sa hauteur en marchant, il s'arrête à côté de lui sans se retourner et tourne avec lui quand il pivote sur place ou fait un pas de côté. Fini les écarts de trajectoire et les détours pour se réaligner.",
+          "^2Aussi :^7 avec la prise ferme, les deux ne se poussent plus hors de leur trajectoire, les petites corrections font désormais effet, et la page intégrée charge ses fichiers avec une marque de version, pour que le jeu ne garde pas une ancienne copie après une mise à jour."
+        ],
+        "es": [
+          "^3Actualización del agarre firme: caminar juntos, rehecho.^7 config, locales y bridge son los mismos que en 1.1.2.",
+          "^2Agarre firme:^7 el segundo jugador ahora mantiene por sí solo su sitio junto al primero: a su altura al caminar, se detiene a su lado sin darse la vuelta y gira con él cuando gira en el sitio o da un paso a un lado. Se acabó desviarse de la línea y dar vueltas para volver a alinearse.",
+          "^2Además:^7 con el agarre firme los dos ya no se empujan fuera de su rumbo, las pequeñas correcciones ahora surten efecto, y la página integrada carga sus archivos con una marca de versión, para que el juego no conserve una copia antigua tras una actualización."
+        ],
+        "pt-br": [
+          "^3Atualização do aperto firme: caminhar juntos, refeito.^7 config, locales e bridge são os mesmos da 1.1.2.",
+          "^2Aperto firme:^7 o segundo jogador agora mantém sozinho o seu lugar ao lado do primeiro: na mesma linha ao caminhar, para ao lado dele sem se virar e gira junto quando ele gira no lugar ou dá um passo para o lado. Chega de sair da linha e dar voltas para se alinhar de novo.",
+          "^2Também:^7 com o aperto firme os dois não se empurram mais para fora do caminho, pequenas correções agora fazem efeito, e a página integrada carrega seus arquivos com uma marca de versão, para que o jogo não guarde uma cópia antiga depois de uma atualização."
+        ],
+        "it": [
+          "^3Aggiornamento della presa salda: camminare insieme, rifatto.^7 config, locales e bridge sono gli stessi della 1.1.2.",
+          "^2Presa salda:^7 il secondo giocatore ora mantiene da solo il suo posto accanto al primo: alla sua altezza mentre cammina, si ferma accanto a lui senza girarsi e si gira con lui quando si volta sul posto o fa un passo di lato. Basta uscire dalla linea e girare intorno per riallinearsi.",
+          "^2Inoltre:^7 con la presa salda i due non si spingono più fuori rotta, le piccole correzioni ora hanno effetto, e la pagina integrata carica i suoi file con un segno di versione, così il gioco non può tenere una copia vecchia dopo un aggiornamento."
+        ],
+        "nl": [
+          "^3Update van de stevige greep: samen lopen, opnieuw gebouwd.^7 config, locales en bridge zijn dezelfde als in 1.1.2.",
+          "^2Stevige greep:^7 de tweede speler houdt nu vanzelf zijn plek naast de eerste: op gelijke hoogte tijdens het lopen, blijft naast hem staan zonder zich om te draaien en draait mee als de eerste ter plekke draait of een stap opzij zet. Geen afwijken van de lijn en rondlopen meer om weer op één lijn te komen.",
+          "^2Verder:^7 met een stevige greep duwen de twee elkaar niet meer uit koers, kleine correcties werken nu, en de ingebouwde pagina laadt zijn bestanden met een versiemerk, zodat het spel na een update geen oude kopie houdt."
+        ],
+        "pl": [
+          "^3Aktualizacja mocnego uchwytu: wspólne chodzenie od nowa.^7 config, locales i bridge są takie same jak w 1.1.2.",
+          "^2Mocny uchwyt:^7 drugi gracz sam utrzymuje teraz swoje miejsce obok pierwszego: idzie z nim w jednej linii, zatrzymuje się obok niego bez odwracania się i obraca się razem z nim, gdy ten obraca się w miejscu lub robi krok w bok. Koniec ze zbaczaniem z linii i krążeniem, by znów się ustawić.",
+          "^2Poza tym:^7 przy mocnym uchwycie oboje nie spychają się już nawzajem z kursu, małe poprawki teraz działają, a wbudowana strona wczytuje pliki ze znacznikiem wersji, więc gra nie zatrzyma starej kopii po aktualizacji."
+        ],
+        "ru": [
+          "^3Обновление крепкого хвата: совместная ходьба переделана.^7 config, locales и bridge такие же, как в 1.1.2.",
+          "^2Крепкий хват:^7 второй игрок теперь сам держит своё место рядом с первым: идёт с ним вровень, останавливается рядом, не разворачиваясь, и поворачивается вместе с ним, когда тот поворачивается на месте или делает шаг в сторону. Больше никакого ухода с линии и кружения, чтобы снова выровняться.",
+          "^2Также:^7 при крепком хвате двое больше не сталкивают друг друга с курса, небольшие поправки теперь срабатывают, а встроенная страница загружает файлы с меткой версии, чтобы игра не держала старую копию после обновления."
+        ],
+        "cs": [
+          "^3Aktualizace pevného stisku: společná chůze přepracována.^7 config, locales a bridge jsou stejné jako ve 1.1.2.",
+          "^2Pevný stisk:^7 druhý hráč teď sám drží své místo vedle prvního: při chůzi jde s ním v jedné řadě, zastaví se vedle něj, aniž by se otočil, a otočí se s ním, když se první otočí na místě nebo udělá krok stranou. Už žádné uhýbání z linie a obcházení kvůli novému srovnání.",
+          "^2Dále:^7 při pevném stisku se ti dva už navzájem nevytlačují z kurzu, malé opravy teď fungují a vestavěná stránka načítá své soubory se značkou verze, takže si hra po aktualizaci neponechá starou kopii."
+        ],
+        "sv": [
+          "^3Uppdatering av fast grepp: att gå tillsammans, ombyggt.^7 config, locales och bridge är desamma som i 1.1.2.",
+          "^2Fast grepp:^7 den andra spelaren håller nu sin plats bredvid den första av sig själv: i jämnhöjd när de går, stannar bredvid utan att vända sig om och vänder sig med när den första vänder på stället eller tar ett steg åt sidan. Ingen mer avdrift från linjen och inget mer cirklande för att ställa upp sig igen.",
+          "^2Dessutom:^7 med fast grepp knuffar de två inte längre varandra ur kurs, små korrigeringar får nu effekt, och den inbyggda sidan laddar sina filer med ett versionsmärke, så att spelet inte behåller en gammal kopia efter en uppdatering."
+        ],
+        "da": [
+          "^3Opdatering af fast greb: at gå sammen, bygget om.^7 config, locales og bridge er de samme som i 1.1.2.",
+          "^2Fast greb:^7 den anden spiller holder nu selv sin plads ved siden af den første: på linje, mens de går, stopper ved siden af uden at vende sig om og drejer med, når den første drejer på stedet eller tager et skridt til siden. Slut med at glide ud af linjen og gå i ring for at stille sig op igen.",
+          "^2Desuden:^7 med fast greb skubber de to ikke længere hinanden ud af kurs, små rettelser virker nu, og den indbyggede side indlæser sine filer med et versionsmærke, så spillet ikke beholder en gammel kopi efter en opdatering."
+        ],
+        "ro": [
+          "^3Actualizare a strânsorii ferme: mersul împreună, refăcut.^7 config, locales și bridge sunt aceleași ca în 1.1.2.",
+          "^2Strânsoare fermă:^7 al doilea jucător își păstrează acum singur locul lângă primul: la același nivel când merg, se oprește lângă el fără să se întoarcă și se rotește odată cu el când primul se rotește pe loc sau face un pas lateral. Gata cu ieșitul din linie și cu învârtitul pentru a se alinia din nou.",
+          "^2De asemenea:^7 cu strânsoarea fermă cei doi nu se mai împing unul pe altul de pe traseu, corecțiile mici au acum efect, iar pagina integrată își încarcă fișierele cu un marcaj de versiune, ca jocul să nu păstreze o copie veche după o actualizare."
+        ],
+        "hu": [
+          "^3Erős fogás frissítés: az együtt séta újraépítve.^7 A config, a locales és a bridge ugyanaz, mint az 1.1.2-ben.",
+          "^2Erős fogás:^7 a második játékos most magától tartja a helyét az első mellett: séta közben egy vonalban marad vele, megfordulás nélkül megáll mellette, és vele fordul, amikor az első helyben fordul vagy oldalra lép. Nincs többé letérés a vonalról és körözés az újbóli igazodáshoz.",
+          "^2Továbbá:^7 erős fogásnál a kettő már nem löki ki egymást az irányból, a kis korrekciók most hatnak, és a beépített oldal verziójelöléssel tölti be a fájljait, így a játék frissítés után nem tarthat meg régi másolatot."
+        ],
+        "zh-cn": [
+          "^3紧握更新：两人同行，全新重做。^7 config、locales 和 bridge 与 1.1.2 相同。",
+          "^2紧握：^7 第二名玩家现在会自行保持在第一名玩家身旁的位置：行走时与其并排，对方停下时在其身旁停下而不转身，对方原地转身或侧跨一步时也随之转向。不再偏离路线，也不必绕圈重新对齐。",
+          "^2此外：^7 紧握时两人不再互相把对方挤偏，细小的修正现在能够生效；内置页面加载文件时带有版本标记，更新后游戏不会继续使用旧副本。"
+        ],
+        "ar": [
+          "^3تحديث القبضة القوية: المشي معًا أُعيد بناؤه.^7 ملفات config وlocales وbridge كما هي في 1.1.2.",
+          "^2القبضة القوية:^7 يحافظ اللاعب الثاني الآن من تلقاء نفسه على مكانه بجانب الأول: يسير بمحاذاته، ويتوقف بجانبه دون أن يستدير، ويستدير معه عندما يستدير الأول في مكانه أو يخطو جانبًا. لا مزيد من الانحراف عن الخط والدوران لإعادة الاصطفاف.",
+          "^2أيضًا:^7 مع القبضة القوية لم يعد الاثنان يدفع أحدهما الآخر عن مساره، وأصبحت التصحيحات الصغيرة تُحدث أثرها، وتحمّل الصفحة المدمجة ملفاتها مع علامة إصدار حتى لا تحتفظ اللعبة بنسخة قديمة بعد التحديث."
+        ]
+      }
+    },
     {
       "version": "1.1.2",
       "changes": {
