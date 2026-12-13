@@ -108,6 +108,10 @@ Good to know:
   with different walk styles keep together. Their own style comes back when they let go (`Config.DefaultWalk`).
 - **Players' own settings.** `/handhold` opens a small panel where each player sets the countdown ring's size,
   opacity and colour. It is kept on their machine. Switch it off with `Config.PlayerSettings`.
+- **One language, or one for each player.** By default everyone reads the server's language (`Config.Locale`). An
+  international server can switch on `Config.PlayerSettings.language`: every player then picks their own in
+  `/handhold`, and the menu, key guide, marker and panel change at once. Players who have not picked one read
+  `Config.Locale`, or with `gameLanguage = true` the language their game is set to.
 
 ## 4. Configuration
 
@@ -117,7 +121,7 @@ Good to know:
 |---|---|---|
 | `Config.Locale` | `'en'` | A file name in `locales/` without `.lua`. See [Languages](#locales) for the included ones. |
 | `Config.Accent` | `'#ffc526'` | The colour of the built-in menu, marker, rings and key guide, as `'#rrggbb'`. |
-| `Config.PlayerSettings` | on, `handhold` | The `/handhold` panel for each player's own ring. `enabled = false`: no command, everyone sees the server's look. |
+| `Config.PlayerSettings` | on, `handhold` | The `/handhold` panel for each player's own ring. `enabled = false`: no command, everyone sees the server's look. `language` (`false`): `true` lets each player pick their language there; off, everyone reads `Config.Locale`. With it on, `gameLanguage = true`: a player who has not picked one reads their game's; `languages = { 'en', 'de' }`: only these can be picked. See [Languages](#locales). |
 | `Config.Target` | `'auto'` | Where the menu on another player lives. See [section 5](#5-interaction-target-systems). |
 | `Config.HandMarker` | `true` | A marker on a held-out hand, with the key to take it. `false`: nothing is drawn and nothing runs for it. |
 | `Config.HandMarkerHide` | `3` | Seconds after which the built-in marker's key and "Take hand" fade out; the diamond stays. They show again when the hand comes back into reach. `0` or `false`: they stay as long as the hand is in reach. |
@@ -177,6 +181,14 @@ the game's help box used as a key guide) may not draw Arabic letters; the built-
 
 Key binding names are saved by the game when a player first gets the binding, so a player who already has it keeps
 the old language there until they reset it in the key settings.
+
+**A language for each player.** Off by default: everyone reads `Config.Locale`. With `Config.PlayerSettings.language = true`, `/handhold` has a language
+list: every file in `locales/` (or only those in `Config.PlayerSettings.languages`), each under its own name
+(`language_name` at the top of its file), and first "Automatic", which is `Config.Locale`, or with
+`gameLanguage = true` the language the player's game is set to when `locales/` has it. The choice is kept on the
+player's machine and the menu entries, key guide, hand marker and panel change at once. A language you add shows in
+the list too; give it a `language_name`. The key binding names follow the language read when the player first gets
+the binding (see above). The server console stays in `Config.Locale`.
 
 ### `config/poses.lua`
 

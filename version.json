@@ -9,102 +9,119 @@
           "^3Update 1.2.0: walking together rebuilt, and two new holds.^7 bridge is the same as in 1.1.2; config and locales have new lines.",
           "^2Firm grip:^7 the second player now keeps their place beside the first by themselves: level while walking, stopping beside them without turning round, and turning with them when they turn or step aside on the spot. No more drifting off the line and circling round to line up again. Turns, curves and starts from standing are walked together too.",
           "^2New:^7 Arm round shoulders and Arm round waist, in the menu on another player. Each has its own switch in Config.Holds (on by default) and an optional key in Config.Keys, and goes on at once or as an offer the other accepts first (Config.HoldStart).",
+          "^2New:^7 a language for each player, for international servers. Off by default (everyone reads Config.Locale); with Config.PlayerSettings.language = true every player picks their own in /handhold.",
           "^2Also:^7 while the grip is firm the two no longer bump each other off course, small corrections now take effect, and the built-in page loads its files with a version mark, so the game cannot keep an older copy after an update."
         ],
         "tr": [
           "^3Güncelleme 1.2.0: birlikte yürüme baştan yapıldı, iki yeni tutuş eklendi.^7 bridge 1.1.2 ile aynı; config ve locales dosyalarında yeni satırlar var.",
           "^2Sıkı Tut:^7 ikinci oyuncu artık ilkinin yanındaki yerini kendiliğinden korur: yürürken aynı hizada kalır, ilki durunca arkasını dönmeden yanında durur, ilki yerinde döndüğünde ya da yana adım attığında onunla birlikte döner. Artık hattan kayıp yeniden hizalanmak için etrafında dolanmak yok. Dönüşler, kavisler ve duruştan kalkışlar da birlikte yürünür.",
           "^2Yeni:^7 Omzuna Kol At ve Beline Sarıl, diğer oyuncunun menüsünde. Her birinin Config.Holds içinde kendi açma/kapama ayarı (varsayılan olarak açık) var, hemen ya da karşı tarafın önce kabul ettiği bir teklif olarak başlar (Config.HoldStart) ve Config.Keys içinde isteğe bağlı bir tuşu olabilir.",
+          "^2Yeni:^7 uluslararası sunucular için her oyuncuya kendi dili. Varsayılan olarak kapalı (herkes Config.Locale dilini okur); Config.PlayerSettings.language = true ile her oyuncu /handhold içinden kendi dilini seçer.",
           "^2Ayrıca:^7 tutuş sıkıyken iki beden artık birbirini yolundan itmez, küçük düzeltmeler artık etkili olur ve dahili sayfa dosyalarını bir sürüm işaretiyle yükler; böylece oyun bir güncellemeden sonra eski kopyayı tutamaz."
         ],
         "de": [
           "^3Update 1.2.0: gemeinsames Gehen neu gebaut, dazu zwei neue Griffe.^7 bridge ist dieselbe wie in 1.1.2; config und locales haben neue Zeilen.",
           "^2Fester Griff:^7 Der zweite Spieler hält seinen Platz neben dem ersten jetzt von selbst: auf gleicher Höhe beim Gehen, er bleibt neben ihm stehen, ohne sich umzudrehen, und dreht sich mit, wenn der erste sich auf der Stelle dreht oder zur Seite tritt. Kein Abdriften von der Linie und kein Herumlaufen mehr, um sich neu auszurichten. Auch durch Kurven, Bögen und beim Losgehen aus dem Stand bleiben die beiden zusammen.",
           "^2Neu:^7 Arm um die Schultern und Arm um die Taille, im Menü an einem anderen Spieler. Jeder hat seinen eigenen Schalter in Config.Holds (standardmäßig an) und eine optionale Taste in Config.Keys und beginnt sofort oder als Angebot, das der andere zuerst annimmt (Config.HoldStart).",
+          "^2Neu:^7 eine Sprache für jeden Spieler, für internationale Server. Standardmäßig aus (alle lesen Config.Locale); mit Config.PlayerSettings.language = true wählt jeder Spieler seine eigene in /handhold.",
           "^2Außerdem:^7 Bei festem Griff stoßen sich die beiden nicht mehr gegenseitig vom Kurs ab, kleine Korrekturen wirken jetzt, und die eingebaute Seite lädt ihre Dateien mit einer Versionsmarke, damit das Spiel nach einem Update keine alte Kopie behält."
         ],
         "fr": [
           "^3Mise à jour 1.2.0 : la marche à deux refaite, et deux nouvelles prises.^7 bridge est identique à la 1.1.2 ; config et locales ont de nouvelles lignes.",
           "^2Prise ferme :^7 le second joueur garde désormais de lui-même sa place à côté du premier : à sa hauteur en marchant, il s'arrête à côté de lui sans se retourner et tourne avec lui quand il pivote sur place ou fait un pas de côté. Fini les écarts de trajectoire et les détours pour se réaligner. Les virages, les courbes et les départs à l'arrêt se font aussi ensemble.",
           "^2Nouveau :^7 Bras autour des épaules et Bras autour de la taille, dans le menu sur un autre joueur. Chacun a son propre interrupteur dans Config.Holds (activé par défaut) et une touche facultative dans Config.Keys, et commence aussitôt ou comme une offre que l'autre accepte d'abord (Config.HoldStart).",
+          "^2Nouveau :^7 une langue pour chaque joueur, pour les serveurs internationaux. Désactivé par défaut (tout le monde lit Config.Locale) ; avec Config.PlayerSettings.language = true, chaque joueur choisit la sienne dans /handhold.",
           "^2Aussi :^7 avec la prise ferme, les deux ne se poussent plus hors de leur trajectoire, les petites corrections font désormais effet, et la page intégrée charge ses fichiers avec une marque de version, pour que le jeu ne garde pas une ancienne copie après une mise à jour."
         ],
         "es": [
           "^3Actualización 1.2.0: caminar juntos, rehecho, y dos agarres nuevos.^7 bridge es el mismo que en 1.1.2; config y locales tienen líneas nuevas.",
           "^2Agarre firme:^7 el segundo jugador ahora mantiene por sí solo su sitio junto al primero: a su altura al caminar, se detiene a su lado sin darse la vuelta y gira con él cuando gira en el sitio o da un paso a un lado. Se acabó desviarse de la línea y dar vueltas para volver a alinearse. Las curvas, los giros y las salidas desde parado también se caminan juntos.",
           "^2Nuevo:^7 Abrazar por los hombros y Abrazar por la cintura, en el menú sobre otro jugador. Cada uno tiene su propio interruptor en Config.Holds (activado por defecto) y una tecla opcional en Config.Keys, y empieza al momento o como una oferta que el otro acepta primero (Config.HoldStart).",
+          "^2Nuevo:^7 un idioma para cada jugador, para servidores internacionales. Desactivado por defecto (todos leen Config.Locale); con Config.PlayerSettings.language = true cada jugador elige el suyo en /handhold.",
           "^2Además:^7 con el agarre firme los dos ya no se empujan fuera de su rumbo, las pequeñas correcciones ahora surten efecto, y la página integrada carga sus archivos con una marca de versión, para que el juego no conserve una copia antigua tras una actualización."
         ],
         "pt-br": [
           "^3Atualização 1.2.0: caminhar juntos, refeito, e dois novos jeitos de segurar.^7 bridge é o mesmo da 1.1.2; config e locales têm linhas novas.",
           "^2Aperto firme:^7 o segundo jogador agora mantém sozinho o seu lugar ao lado do primeiro: na mesma linha ao caminhar, para ao lado dele sem se virar e gira junto quando ele gira no lugar ou dá um passo para o lado. Chega de sair da linha e dar voltas para se alinhar de novo. Curvas, voltas e saídas a partir de parado também são feitas juntos.",
           "^2Novo:^7 Abraçar pelos ombros e Abraçar pela cintura, no menu sobre outro jogador. Cada um tem seu próprio interruptor em Config.Holds (ligado por padrão) e uma tecla opcional em Config.Keys, e começa na hora ou como uma oferta que o outro aceita primeiro (Config.HoldStart).",
+          "^2Novo:^7 um idioma para cada jogador, para servidores internacionais. Desligado por padrão (todos leem Config.Locale); com Config.PlayerSettings.language = true cada jogador escolhe o seu em /handhold.",
           "^2Também:^7 com o aperto firme os dois não se empurram mais para fora do caminho, pequenas correções agora fazem efeito, e a página integrada carrega seus arquivos com uma marca de versão, para que o jogo não guarde uma cópia antiga depois de uma atualização."
         ],
         "it": [
           "^3Aggiornamento 1.2.0: camminare insieme, rifatto, e due nuove prese.^7 bridge è lo stesso della 1.1.2; config e locales hanno righe nuove.",
           "^2Presa salda:^7 il secondo giocatore ora mantiene da solo il suo posto accanto al primo: alla sua altezza mentre cammina, si ferma accanto a lui senza girarsi e si gira con lui quando si volta sul posto o fa un passo di lato. Basta uscire dalla linea e girare intorno per riallinearsi. Anche curve, svolte e partenze da fermi si fanno insieme.",
           "^2Novità:^7 Braccio intorno alle spalle e Braccio intorno alla vita, nel menu su un altro giocatore. Ognuno ha il suo interruttore in Config.Holds (attivo di default) e un tasto facoltativo in Config.Keys, e inizia subito o come un'offerta che l'altro accetta prima (Config.HoldStart).",
+          "^2Novità:^7 una lingua per ogni giocatore, per i server internazionali. Disattivata di base (tutti leggono Config.Locale); con Config.PlayerSettings.language = true ogni giocatore sceglie la propria in /handhold.",
           "^2Inoltre:^7 con la presa salda i due non si spingono più fuori rotta, le piccole correzioni ora hanno effetto, e la pagina integrata carica i suoi file con un segno di versione, così il gioco non può tenere una copia vecchia dopo un aggiornamento."
         ],
         "nl": [
           "^3Update 1.2.0: samen lopen opnieuw gebouwd, en twee nieuwe manieren van vasthouden.^7 bridge is dezelfde als in 1.1.2; config en locales hebben nieuwe regels.",
           "^2Stevige greep:^7 de tweede speler houdt nu vanzelf zijn plek naast de eerste: op gelijke hoogte tijdens het lopen, blijft naast hem staan zonder zich om te draaien en draait mee als de eerste ter plekke draait of een stap opzij zet. Geen afwijken van de lijn en rondlopen meer om weer op één lijn te komen. Ook bochten, krommingen en weglopen vanuit stilstand gaan nu samen.",
           "^2Nieuw:^7 Arm om de schouders en Arm om het middel, in het menu op een andere speler. Elk heeft een eigen schakelaar in Config.Holds (standaard aan) en een optionele toets in Config.Keys, en begint meteen of als een aanbod dat de ander eerst accepteert (Config.HoldStart).",
+          "^2Nieuw:^7 een taal per speler, voor internationale servers. Standaard uit (iedereen leest Config.Locale); met Config.PlayerSettings.language = true kiest elke speler zijn eigen taal in /handhold.",
           "^2Verder:^7 met een stevige greep duwen de twee elkaar niet meer uit koers, kleine correcties werken nu, en de ingebouwde pagina laadt zijn bestanden met een versiemerk, zodat het spel na een update geen oude kopie houdt."
         ],
         "pl": [
           "^3Aktualizacja 1.2.0: wspólne chodzenie od nowa i dwa nowe chwyty.^7 bridge jest taki sam jak w 1.1.2; config i locales mają nowe linie.",
           "^2Mocny uchwyt:^7 drugi gracz sam utrzymuje teraz swoje miejsce obok pierwszego: idzie z nim w jednej linii, zatrzymuje się obok niego bez odwracania się i obraca się razem z nim, gdy ten obraca się w miejscu lub robi krok w bok. Koniec ze zbaczaniem z linii i krążeniem, by znów się ustawić. Zakręty, łuki i ruszanie z miejsca też idą wspólnie.",
           "^2Nowość:^7 Obejmij za ramiona i Obejmij w pasie, w menu na innym graczu. Każdy ma własny przełącznik w Config.Holds (domyślnie włączony) i opcjonalny klawisz w Config.Keys, a zaczyna się od razu albo jako propozycja, którą drugi gracz najpierw akceptuje (Config.HoldStart).",
+          "^2Nowość:^7 osobny język dla każdego gracza, dla serwerów międzynarodowych. Domyślnie wyłączone (wszyscy czytają Config.Locale); z Config.PlayerSettings.language = true każdy gracz wybiera swój w /handhold.",
           "^2Poza tym:^7 przy mocnym uchwycie oboje nie spychają się już nawzajem z kursu, małe poprawki teraz działają, a wbudowana strona wczytuje pliki ze znacznikiem wersji, więc gra nie zatrzyma starej kopii po aktualizacji."
         ],
         "ru": [
           "^3Обновление 1.2.0: совместная ходьба переделана, и два новых объятия.^7 bridge такой же, как в 1.1.2; в config и locales есть новые строки.",
           "^2Крепкий хват:^7 второй игрок теперь сам держит своё место рядом с первым: идёт с ним вровень, останавливается рядом, не разворачиваясь, и поворачивается вместе с ним, когда тот поворачивается на месте или делает шаг в сторону. Больше никакого ухода с линии и кружения, чтобы снова выровняться. Повороты, дуги и начало движения с места тоже проходят вместе.",
           "^2Новое:^7 «Обнять за плечи» и «Обнять за талию» в меню на другом игроке. У каждого свой переключатель в Config.Holds (по умолчанию включён) и необязательная клавиша в Config.Keys; начинается сразу или как предложение, которое другой сначала принимает (Config.HoldStart).",
+          "^2Новое:^7 свой язык для каждого игрока, для международных серверов. По умолчанию выключено (все читают Config.Locale); с Config.PlayerSettings.language = true каждый игрок выбирает свой в /handhold.",
           "^2Также:^7 при крепком хвате двое больше не сталкивают друг друга с курса, небольшие поправки теперь срабатывают, а встроенная страница загружает файлы с меткой версии, чтобы игра не держала старую копию после обновления."
         ],
         "cs": [
           "^3Aktualizace 1.2.0: společná chůze přepracována a dvě nová objetí.^7 bridge je stejný jako ve 1.1.2; config a locales mají nové řádky.",
           "^2Pevný stisk:^7 druhý hráč teď sám drží své místo vedle prvního: při chůzi jde s ním v jedné řadě, zastaví se vedle něj, aniž by se otočil, a otočí se s ním, když se první otočí na místě nebo udělá krok stranou. Už žádné uhýbání z linie a obcházení kvůli novému srovnání. Zatáčky, oblouky i rozejití z místa teď zvládnou také spolu.",
           "^2Nové:^7 Obejmout kolem ramen a Obejmout kolem pasu, v nabídce na jiném hráči. Každé má vlastní přepínač v Config.Holds (ve výchozím stavu zapnutý) a volitelnou klávesu v Config.Keys a začne hned nebo jako nabídka, kterou druhý nejdřív přijme (Config.HoldStart).",
+          "^2Nové:^7 vlastní jazyk pro každého hráče, pro mezinárodní servery. Ve výchozím stavu vypnuto (všichni čtou Config.Locale); s Config.PlayerSettings.language = true si každý hráč vybere svůj v /handhold.",
           "^2Dále:^7 při pevném stisku se ti dva už navzájem nevytlačují z kurzu, malé opravy teď fungují a vestavěná stránka načítá své soubory se značkou verze, takže si hra po aktualizaci neponechá starou kopii."
         ],
         "sv": [
           "^3Uppdatering 1.2.0: att gå tillsammans ombyggt, och två nya grepp.^7 bridge är densamma som i 1.1.2; config och locales har nya rader.",
           "^2Fast grepp:^7 den andra spelaren håller nu sin plats bredvid den första av sig själv: i jämnhöjd när de går, stannar bredvid utan att vända sig om och vänder sig med när den första vänder på stället eller tar ett steg åt sidan. Ingen mer avdrift från linjen och inget mer cirklande för att ställa upp sig igen. Svängar, kurvor och start från stillastående går de också tillsammans.",
           "^2Nytt:^7 Arm om axlarna och Arm om midjan, i menyn på en annan spelare. Var och en har en egen brytare i Config.Holds (på som standard) och en valfri tangent i Config.Keys, och börjar direkt eller som ett erbjudande som den andra först accepterar (Config.HoldStart).",
+          "^2Nytt:^7 ett eget språk för varje spelare, för internationella servrar. Av som standard (alla läser Config.Locale); med Config.PlayerSettings.language = true väljer varje spelare sitt eget i /handhold.",
           "^2Dessutom:^7 med fast grepp knuffar de två inte längre varandra ur kurs, små korrigeringar får nu effekt, och den inbyggda sidan laddar sina filer med ett versionsmärke, så att spelet inte behåller en gammal kopia efter en uppdatering."
         ],
         "da": [
           "^3Opdatering 1.2.0: at gå sammen bygget om, og to nye greb.^7 bridge er den samme som i 1.1.2; config og locales har nye linjer.",
           "^2Fast greb:^7 den anden spiller holder nu selv sin plads ved siden af den første: på linje, mens de går, stopper ved siden af uden at vende sig om og drejer med, når den første drejer på stedet eller tager et skridt til siden. Slut med at glide ud af linjen og gå i ring for at stille sig op igen. Sving, kurver og start fra stående går de også sammen.",
           "^2Nyt:^7 Arm om skuldrene og Arm om livet, i menuen på en anden spiller. Hver har sin egen kontakt i Config.Holds (slået til som standard) og en valgfri tast i Config.Keys, og starter med det samme eller som et tilbud, den anden først accepterer (Config.HoldStart).",
+          "^2Nyt:^7 et sprog for hver spiller, til internationale servere. Slået fra som standard (alle læser Config.Locale); med Config.PlayerSettings.language = true vælger hver spiller sit eget i /handhold.",
           "^2Desuden:^7 med fast greb skubber de to ikke længere hinanden ud af kurs, små rettelser virker nu, og den indbyggede side indlæser sine filer med et versionsmærke, så spillet ikke beholder en gammel kopi efter en opdatering."
         ],
         "ro": [
           "^3Actualizare 1.2.0: mersul împreună refăcut și două prinderi noi.^7 bridge este același ca în 1.1.2; config și locales au rânduri noi.",
           "^2Strânsoare fermă:^7 al doilea jucător își păstrează acum singur locul lângă primul: la același nivel când merg, se oprește lângă el fără să se întoarcă și se rotește odată cu el când primul se rotește pe loc sau face un pas lateral. Gata cu ieșitul din linie și cu învârtitul pentru a se alinia din nou. Virajele, curbele și pornirile din loc se fac și ele împreună.",
           "^2Nou:^7 Braț pe după umeri și Braț pe după talie, în meniul de pe alt jucător. Fiecare are propriul comutator în Config.Holds (activ implicit) și o tastă opțională în Config.Keys și începe imediat sau ca o ofertă pe care celălalt o acceptă mai întâi (Config.HoldStart).",
+          "^2Nou:^7 o limbă pentru fiecare jucător, pentru serverele internaționale. Oprit implicit (toți citesc Config.Locale); cu Config.PlayerSettings.language = true fiecare jucător își alege limba în /handhold.",
           "^2De asemenea:^7 cu strânsoarea fermă cei doi nu se mai împing unul pe altul de pe traseu, corecțiile mici au acum efect, iar pagina integrată își încarcă fișierele cu un marcaj de versiune, ca jocul să nu păstreze o copie veche după o actualizare."
         ],
         "hu": [
           "^3Frissítés 1.2.0: az együtt séta újraépítve, és két új fogás.^7 A bridge ugyanaz, mint az 1.1.2-ben; a config és a locales új sorokat kapott.",
           "^2Erős fogás:^7 a második játékos most magától tartja a helyét az első mellett: séta közben egy vonalban marad vele, megfordulás nélkül megáll mellette, és vele fordul, amikor az első helyben fordul vagy oldalra lép. Nincs többé letérés a vonalról és körözés az újbóli igazodáshoz. A kanyarokat, az íveket és az állásból indulást is együtt teszik meg.",
           "^2Új:^7 Átkarolás vállon és Átkarolás derékon, a másik játékoson nyíló menüben. Mindegyiknek saját kapcsolója van a Config.Holds-ban (alapból be) és egy választható billentyűje a Config.Keys-ben, és azonnal indul vagy ajánlatként, amelyet a másik előbb elfogad (Config.HoldStart).",
+          "^2Új:^7 saját nyelv minden játékosnak, nemzetközi szerverekhez. Alapból ki van kapcsolva (mindenki a Config.Locale nyelvét olvassa); Config.PlayerSettings.language = true esetén minden játékos maga választ a /handhold paneljén.",
           "^2Továbbá:^7 erős fogásnál a kettő már nem löki ki egymást az irányból, a kis korrekciók most hatnak, és a beépített oldal verziójelöléssel tölti be a fájljait, így a játék frissítés után nem tarthat meg régi másolatot."
         ],
         "zh-cn": [
           "^31.2.0 更新：两人同行全新重做，新增两种搂抱。^7 bridge 与 1.1.2 相同；config 和 locales 有新增行。",
           "^2紧握：^7 第二名玩家现在会自行保持在第一名玩家身旁的位置：行走时与其并排，对方停下时在其身旁停下而不转身，对方原地转身或侧跨一步时也随之转向。不再偏离路线，也不必绕圈重新对齐。转弯、弧线和从静止起步也能一起走。",
           "^2新增：^7 搂肩和搂腰，在对其他玩家的菜单中。每种都有自己的开关 Config.Holds（默认开启）和可选按键 Config.Keys，可以立即生效，或作为对方需先接受的邀请（Config.HoldStart）。",
+          "^2新增：^7 每位玩家可用自己的语言，适合国际服务器。默认关闭（所有人使用 Config.Locale）；设置 Config.PlayerSettings.language = true 后，每位玩家可在 /handhold 中选择自己的语言。",
           "^2此外：^7 紧握时两人不再互相把对方挤偏，细小的修正现在能够生效；内置页面加载文件时带有版本标记，更新后游戏不会继续使用旧副本。"
         ],
         "ar": [
           "^3تحديث 1.2.0: المشي معًا أُعيد بناؤه، ووضعيتان جديدتان.^7 ملف bridge كما هو في 1.1.2؛ وفي config وlocales أسطر جديدة.",
           "^2القبضة القوية:^7 يحافظ اللاعب الثاني الآن من تلقاء نفسه على مكانه بجانب الأول: يسير بمحاذاته، ويتوقف بجانبه دون أن يستدير، ويستدير معه عندما يستدير الأول في مكانه أو يخطو جانبًا. لا مزيد من الانحراف عن الخط والدوران لإعادة الاصطفاف. والمنعطفات والانحناءات والانطلاق من الوقوف تتم معًا أيضًا.",
           "^2جديد:^7 ضع ذراعك حول الكتفين وضع ذراعك حول الخصر، في القائمة على لاعب آخر. لكل منهما مفتاح تشغيل خاص في Config.Holds (مفعّل افتراضيًا) وزر اختياري في Config.Keys، ويبدأ فورًا أو كعرض يقبله الآخر أولًا (Config.HoldStart).",
+          "^2جديد:^7 لغة لكل لاعب، للخوادم الدولية. معطّلة افتراضيًا (يقرأ الجميع Config.Locale)؛ مع Config.PlayerSettings.language = true يختار كل لاعب لغته في /handhold.",
           "^2أيضًا:^7 مع القبضة القوية لم يعد الاثنان يدفع أحدهما الآخر عن مساره، وأصبحت التصحيحات الصغيرة تُحدث أثرها، وتحمّل الصفحة المدمجة ملفاتها مع علامة إصدار حتى لا تحتفظ اللعبة بنسخة قديمة بعد التحديث."
         ]
       }
