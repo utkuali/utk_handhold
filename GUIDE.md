@@ -111,7 +111,8 @@ Good to know:
 - **One language, or one for each player.** By default everyone reads the server's language (`Config.Locale`). An
   international server can switch on `Config.PlayerSettings.language`: every player then picks their own in
   `/handhold`, and the menu, key guide, marker and panel change at once. Players who have not picked one read
-  `Config.Locale`, or with `gameLanguage = true` the language their game is set to.
+  `Config.Locale`, or with `gameLanguage = true` the language their game is set to. With `language = 'ox_lib'`
+  every player reads the language they chose in ox_lib instead.
 
 ## 4. Configuration
 
@@ -121,7 +122,7 @@ Good to know:
 |---|---|---|
 | `Config.Locale` | `'en'` | A file name in `locales/` without `.lua`. See [Languages](#locales) for the included ones. |
 | `Config.Accent` | `'#ffc526'` | The colour of the built-in menu, marker, rings and key guide, as `'#rrggbb'`. |
-| `Config.PlayerSettings` | on, `handhold` | The `/handhold` panel for each player's own ring. `enabled = false`: no command, everyone sees the server's look. `language` (`false`): `true` lets each player pick their language there; off, everyone reads `Config.Locale`. With it on, `gameLanguage = true`: a player who has not picked one reads their game's; `languages = { 'en', 'de' }`: only these can be picked. See [Languages](#locales). |
+| `Config.PlayerSettings` | on, `handhold` | The `/handhold` panel for each player's own ring. `enabled = false`: no command, everyone sees the server's look. `language` (`false`): `true` lets each player pick their language there; `'ox_lib'`: each player reads their ox_lib language; off, everyone reads `Config.Locale`. With it on, `gameLanguage = true`: a player who has not picked one reads their game's; `languages = { 'en', 'de' }`: only these can be picked. See [Languages](#locales). |
 | `Config.Target` | `'auto'` | Where the menu on another player lives. See [section 5](#5-interaction-target-systems). |
 | `Config.HandMarker` | `true` | A marker on a held-out hand, with the key to take it. `false`: nothing is drawn and nothing runs for it. |
 | `Config.HandMarkerHide` | `3` | Seconds after which the built-in marker's key and "Take hand" fade out; the diamond stays. They show again when the hand comes back into reach. `0` or `false`: they stay as long as the hand is in reach. |
@@ -189,6 +190,12 @@ list: every file in `locales/` (or only those in `Config.PlayerSettings.language
 player's machine and the menu entries, key guide, hand marker and panel change at once. A language you add shows in
 the list too; give it a `language_name`. The key binding names follow the language read when the player first gets
 the binding (see above). The server console stays in `Config.Locale`.
+
+**The ox_lib language.** With `Config.PlayerSettings.language = 'ox_lib'` there is no list in `/handhold`: every
+player reads the language they set in ox_lib's own settings (`/ox_lib`), or the server's `ox:locale` until they set
+one, and a change there shows at once. ox_lib's codes are the ones in `locales/` (`en`, `de`, `pt-br`,
+`zh-cn`, ...); its `pt` reads `pt-br`. A language `locales/` does not have, or no ox_lib, reads `Config.Locale`.
+Players can only pick their own language in ox_lib when `setr ox:userLocales 1` (ox_lib's default).
 
 ### `config/poses.lua`
 
